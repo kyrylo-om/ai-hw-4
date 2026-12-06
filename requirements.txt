@@ -1,0 +1,13 @@
+# Install PyTorch separately, matching your GPU:
+#   NVIDIA: https://pytorch.org/get-started/locally/   AMD (ROCm): https://rocm.docs.amd.com
+pandas>=2.0
+numpy
+matplotlib
+requests
+tqdm
+ipywidgets
+huggingface_hub
+# HF backend and fine-tuning
+transformers>=4.56
+accelerate
+peft
