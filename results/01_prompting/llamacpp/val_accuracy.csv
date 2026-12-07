@@ -1,0 +1,7 @@
+model,strategy,accuracy,ci95,no_answer_%,format_err_%,gen_seconds
+gemma,zero_shot,60.2,55.2–65.0,0.0,0.3,125.3
+gemma,cot,83.8,79.7–87.1,0.0,0.3,308.7
+gemma,tool,91.6,88.4–94.0,1.6,0.0,273.4
+mamay,zero_shot,64.4,59.5–69.0,0.0,0.0,124.3
+mamay,cot,88.2,84.6–91.1,0.0,0.3,258.3
+mamay,tool,67.8,63.0–72.3,18.1,0.0,232.4
