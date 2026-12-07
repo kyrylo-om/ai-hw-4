@@ -1,7 +1,7 @@
 ,correct,other_wrong,typical_error,format,code_error,no_answer
 gemma/zero_shot,230,145,6,1,0,0
 gemma/cot,320,45,16,1,0,0
-gemma/tool,350,24,2,0,6,0
+gemma/tool,352,25,2,0,3,0
 mamay/zero_shot,246,127,9,0,0,0
 mamay/cot,337,36,8,1,0,0
-mamay/tool,259,42,12,0,68,1
+mamay/tool,308,50,13,0,10,1
