@@ -1,0 +1,7 @@
+,correct,other_wrong,typical_error,format,code_error
+gemma/zero_shot,214,161,7,0,0
+gemma/cot,306,64,11,1,0
+gemma/tool,338,29,2,1,12
+mamay/zero_shot,173,205,4,0,0
+mamay/cot,312,55,14,1,0
+mamay/tool,76,8,0,0,298
