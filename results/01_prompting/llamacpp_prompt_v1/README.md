@@ -1,0 +1,1 @@
+Validation runs with prompt v1 (format rules contained sample numbers 1220 / 17.7 / 9/10, which the models copied in zero-shot). `val_accuracy.csv` is re-scored with the final answer extraction (python-tagged code block, Decimal rounding). gemma/zero_shot `gen_seconds` was measured while llama.cpp was still running on the CPU.

@@ -124,7 +124,7 @@ if isinstance(ans, bool) or ans is None:
 elif isinstance(ans, Fraction):
     out = {"value": f"{ans.numerator}/{ans.denominator}"}
 elif isinstance(ans, Decimal):
-    out = {"value": format(ans, "f")}
+    out = {"value": format(round(ans, 10), "f")}  # same 10-place rounding as floats (Decimal(61.35) noise)
 elif isinstance(ans, float):
     out = {"value": repr(round(ans, 10))}
 elif isinstance(ans, int):
@@ -135,8 +135,13 @@ print(json.dumps(out))
 """
 
 
+_PYTHON_BLOCK = re.compile(r"```(?:python|py)[ \t]*\n(.*?)```", re.DOTALL | re.IGNORECASE)
+
+
 def extract_code(output: str) -> str | None:
-    blocks = _CODE_BLOCK.findall(output or "")
+    """Last ```python block. Untagged blocks are only a fallback: models often add an
+    imagined "output" block (```\\n600.0\\n```) after the code."""
+    blocks = _PYTHON_BLOCK.findall(output or "") or _CODE_BLOCK.findall(output or "")
     return blocks[-1] if blocks else None
 
 

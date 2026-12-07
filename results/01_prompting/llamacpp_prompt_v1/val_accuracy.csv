@@ -1,0 +1,7 @@
+model,strategy,accuracy,echoed_format_example,gen_seconds
+gemma,zero_shot,56.0,56,2742.9
+gemma,cot,80.1,3,308.8
+gemma,tool,90.6,0,197.7
+mamay,zero_shot,45.3,94,60.0
+mamay,cot,81.7,0,237.0
+mamay,tool,83.8,0,205.9
