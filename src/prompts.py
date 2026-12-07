@@ -73,10 +73,17 @@ TOOL_USE = (
     f"{FORMAT_RULES}"
 )
 
-TEMPLATES = {"zero_shot": ZERO_SHOT, "cot": CHAIN_OF_THOUGHT, "tool": TOOL_USE}
+# Short prompt for fine-tuned students: the solution format (plan + python block with `answer`)
+# and the domain knowledge are learned from the SFT data, so the long instructions are dropped.
+TOOL_SHORT = (
+    "Розв'яжи задачу з математики для 5 класу за допомогою Python.\n\n"
+    "Задача: {statement}"
+)
+
+TEMPLATES = {"zero_shot": ZERO_SHOT, "cot": CHAIN_OF_THOUGHT, "tool": TOOL_USE, "tool_short": TOOL_SHORT}
 
 # Generation budget per strategy (new tokens).
-MAX_TOKENS = {"zero_shot": 64, "cot": 1024, "tool": 512}
+MAX_TOKENS = {"zero_shot": 64, "cot": 1024, "tool": 512, "tool_short": 512}
 
 
 def build_messages(strategy: str, statement: str) -> list[dict]:

@@ -182,7 +182,7 @@ def extract_tool_answer(output: str) -> tuple[str | None, str | None]:
 
 def extract_answers(outputs: list[str], strategy: str, workers: int = 8) -> list[tuple[str | None, str | None]]:
     """(prediction, error) for each output. Tool-use code runs in parallel subprocesses."""
-    if strategy == "tool":
+    if strategy.startswith("tool"):
         with ThreadPoolExecutor(max_workers=workers) as pool:
             return list(pool.map(extract_tool_answer, outputs))
     return [(a, None if a is not None else "no_answer") for a in map(extract_text_answer, outputs)]

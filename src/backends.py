@@ -21,7 +21,7 @@ from tqdm.auto import tqdm
 
 
 class Backend:
-    def generate(self, messages_list: list[list[dict]], max_tokens: int, temperature: float = 0.0) -> list[str]:
+    def generate(self, messages_list: list[list[dict]], max_tokens: int, temperature: float = 0.0, seed: int = 0) -> list[str]:
         raise NotImplementedError
 
     def close(self) -> None:
@@ -58,11 +58,13 @@ class LlamaCppBackend(Backend):
         extra_args: tuple[str, ...] = (),
         log_path: str | Path | None = None,
         startup_timeout: float = 1800,
+        request_extra: dict | None = None,
     ):
         import requests
 
         self.url = f"http://127.0.0.1:{port}"
         self.n_parallel = n_parallel
+        self.request_extra = request_extra or {}  # e.g. {"chat_template_kwargs": {"enable_thinking": False}} for Qwen3
         model_args = ["-m", model] if model.endswith(".gguf") else ["-hf", model]
         cmd = [
             server_bin, *model_args,
@@ -106,7 +108,8 @@ class LlamaCppBackend(Backend):
     def _one(self, messages: list[dict], max_tokens: int, temperature: float, seed: int) -> str:
         import requests
 
-        payload = {"messages": messages, "max_tokens": max_tokens, "temperature": temperature, "seed": seed}
+        payload = {"messages": messages, "max_tokens": max_tokens, "temperature": temperature, "seed": seed,
+                   **self.request_extra}
         for attempt in range(3):
             try:
                 r = requests.post(f"{self.url}/v1/chat/completions", json=payload, timeout=600)

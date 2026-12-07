@@ -11,7 +11,8 @@ from .answers import canonical, extract_answers, numeric_value
 from .prompts import MAX_TOKENS, build_messages
 
 
-def run_strategy(backend, df: pd.DataFrame, strategy: str, out_path: Path, overwrite: bool = False) -> pd.DataFrame:
+def run_strategy(backend, df: pd.DataFrame, strategy: str, out_path: Path, overwrite: bool = False,
+                 temperature: float = 0.0, seed: int = 0) -> pd.DataFrame:
     """Generate raw outputs for every row of `df` and cache them to `out_path` (JSONL).
 
     If the file exists (and covers the same ids), it is loaded instead of re-generating,
@@ -24,12 +25,12 @@ def run_strategy(backend, df: pd.DataFrame, strategy: str, out_path: Path, overw
             return cached
     messages = [build_messages(strategy, s) for s in df["statement"]]
     start = time.time()
-    outputs = backend.generate(messages, max_tokens=MAX_TOKENS[strategy])
+    outputs = backend.generate(messages, max_tokens=MAX_TOKENS[strategy], temperature=temperature, seed=seed)
     elapsed = time.time() - start
     result = pd.DataFrame({"id": df["id"].values, "output": outputs})
     out_path.parent.mkdir(parents=True, exist_ok=True)
     result.to_json(out_path, orient="records", lines=True, force_ascii=False)
-    meta = {"strategy": strategy, "rows": len(df), "seconds": round(elapsed, 1)}
+    meta = {"strategy": strategy, "rows": len(df), "seconds": round(elapsed, 1), "temperature": temperature, "seed": seed}
     out_path.with_suffix(".meta.json").write_text(json.dumps(meta), encoding="utf-8")
     return result
 

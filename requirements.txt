@@ -11,3 +11,5 @@ huggingface_hub
 transformers>=4.56
 accelerate
 peft
+sentencepiece
+protobuf
