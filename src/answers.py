@@ -109,7 +109,7 @@ _RUNNER = r"""
 import contextlib, io, json, math, sys
 from decimal import Decimal
 from fractions import Fraction
-code = sys.stdin.read()
+code = sys.stdin.buffer.read().decode("utf-8")  # bytes: the Windows pipe encoding is not UTF-8
 env = {"math": math, "Decimal": Decimal, "Fraction": Fraction, "__name__": "__main__"}
 buf = io.StringIO()
 try:
@@ -151,15 +151,15 @@ def run_code(code: str | None, timeout: float = 10.0) -> tuple[str | None, str |
         return None, "no_code"
     try:
         proc = subprocess.run(
-            [sys.executable, "-I", "-c", _RUNNER],
-            input=code, capture_output=True, text=True, encoding="utf-8", timeout=timeout,
+            [sys.executable, "-I", "-X", "utf8", "-c", _RUNNER],
+            input=code.encode("utf-8"), capture_output=True, timeout=timeout,
         )
     except subprocess.TimeoutExpired:
         return None, "timeout"
     try:
-        result = json.loads(proc.stdout.strip().splitlines()[-1])
+        result = json.loads(proc.stdout.decode("utf-8", errors="replace").strip().splitlines()[-1])
     except (IndexError, json.JSONDecodeError):
-        return None, f"runner_failed: {proc.stderr[-200:]}"
+        return None, f"runner_failed: {proc.stderr.decode('utf-8', errors='replace')[-200:]}"
     if "error" in result:
         return None, result["error"]
     if "value" in result:
