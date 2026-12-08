@@ -1,5 +1,4 @@
 ,accuracy,code_error_%
-gemma+SFT/tool_short,36.1,59.7
 gemma/zero_shot,60.2,0.0
 mamay/zero_shot,64.4,0.0
 mamay/tool,80.6,2.6
@@ -7,3 +6,4 @@ gemma/cot,83.8,0.0
 mamay/cot,88.2,0.0
 gemma/tool,92.1,0.8
 qwen3-8b/tool (teacher),98.4,0.0
+gemma+SFT/tool_short,99.7,0.0

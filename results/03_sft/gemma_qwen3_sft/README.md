@@ -23,7 +23,6 @@ bf16, loss on the solution tokens only.
 ## Validation accuracy (382 held-out problems of `train.csv`)
 | model | accuracy |
 |---|---|
-| gemma+SFT/tool_short | 36.1% |
 | gemma/zero_shot | 60.2% |
 | mamay/zero_shot | 64.4% |
 | mamay/tool | 80.6% |
@@ -31,5 +30,6 @@ bf16, loss on the solution tokens only.
 | mamay/cot | 88.2% |
 | gemma/tool | 92.1% |
 | qwen3-8b/tool (teacher) | 98.4% |
+| gemma+SFT/tool_short | 99.7% |
 
-All rows: llama.cpp, GGUF Q8_0, greedy decoding.
+All rows: llama.cpp, GGUF Q8_0 base model (fine-tuned rows: + this adapter in f16, applied at runtime), greedy decoding.

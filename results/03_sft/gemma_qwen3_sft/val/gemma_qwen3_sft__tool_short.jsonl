@@ -1,0 +1,382 @@
+{"id":"02d631","output":"Обчислити кількість хвилин у 10 годинах. Для цього потрібно помножити кількість годин на 60.\n\n```python\nanswer = Fraction(10) * 60\n```"}
+{"id":"40960c","output":"Треба знайти неповну частку від ділення 137 на 10, тобто цілу частину результату ділення.\n\n```python\nanswer = 137 \/\/ 10\n```"}
+{"id":"7aac31","output":"Обчислити суму двох цілих чисел: 867 + 244.\n\n```python\nanswer = Fraction(867) + Fraction(244)\n```"}
+{"id":"661602","output":"Обчислити суму двох цілих чисел: 676 + 366.\n\n```python\nanswer = Fraction(676) + Fraction(366)\n```"}
+{"id":"51cc27","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(320)\nbase_area = Fraction(32)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"b18523","output":"Треба знайти неповну частку від ділення 307 на 11, тобто цілу частину результату ділення з остачею.\n\n```python\nanswer = 307 \/\/ 11\n```"}
+{"id":"4782df","output":"Треба перевести 8 годин 36 хвилин у хвилини.\n\n```python\nanswer = 8 * 60 + 36\n```"}
+{"id":"c73833","output":"Обчислити вираз 91 + 7 × 9, дотримуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(91) + Fraction(7) * Fraction(9)\n```"}
+{"id":"99e61a","output":"Треба обчислити, скільки літрів води лишилося у баку після того, як використали частину води уранці та ввечері.\n\n```python\ninitial_water = 742\nused_morning = 231\nused_evening = 41\nremaining_water = initial_water - used_morning - used_evening\nanswer = remaining_water\n```"}
+{"id":"9d94db","output":"Щоб розв'язати рівняння $433 - x = 393$, потрібно знайти невідомий від'ємник $x$. Для цього віднімемо $393$ від $433$.\n\n```python\nanswer = Fraction(433) - Fraction(393)\n```"}
+{"id":"c550a6","output":"Треба знайти число, якщо його 20% становлять 19. За формулою, якщо p% числа становлять a, то число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"19\") * Decimal(\"100\") \/ Decimal(\"20\")\n```"}
+{"id":"f0b2a5","output":"Треба обчислити, скільки з наведених чисел діляться на 9. Число ділиться на 9, якщо сума його цифр ділиться на 9.\n\n```python\nnumbers = [250, 317, 243, 612, 948, 352, 420, 729]\ncount = sum(1 for num in numbers if sum(int(digit) for digit in str(num)) % 9 == 0)\nanswer = count\n```"}
+{"id":"9c62fe","output":"Обчислити добуток числа 2,983 на 10.\n\n```python\nanswer = Decimal(\"2.983\") * 10\n```"}
+{"id":"e344f1","output":"Обчислити суму двох десяткових дробів: 8,9 + 9,4.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"8.9\") + Decimal(\"9.4\")\n```"}
+{"id":"9df867","output":"Треба скоротити дріб 28\/42 повністю і знайти чисельник скороченого дробу.\n\n```python\nfrom math import gcd\n\nnumerator = 28\ndenominator = 42\ngcd_value = gcd(numerator, denominator)\nanswer = numerator \/\/ gcd_value\n```"}
+{"id":"5abc12","output":"Обчислити добуток чисел 422 і 29.\n\n```python\nanswer = Fraction(422, 1) * Fraction(29, 1)\n```"}
+{"id":"b19051","output":"Щоб скоротити дріб 81\/99, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після скорочення знаменник дробу буде відповіддю.\n\n```python\nfrom math import gcd\n\nnumerator = 81\ndenominator = 99\ngcd_value = gcd(numerator, denominator)\nreduced_denominator = denominator \/\/ gcd_value\nanswer = reduced_denominator\n```"}
+{"id":"5334c8","output":"Обчислимо відстань, яку подолала туристична група, рухаючись зі швидкістю 3 км\/год протягом 4 годин. Для цього потрібно помножити швидкість на час.\n\n```python\nfrom fractions import Fraction\n\n# Обчислення відстані\ndistance = Fraction(3) * Fraction(4)\nanswer = distance\n```"}
+{"id":"3d0b3d","output":"Щоб скоротити дріб 60\/75 повністю, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після цього знаменник скороченого дробу буде відповіддю.\n\n```python\nfrom math import gcd\n\nnumerator = 60\ndenominator = 75\ngcd_value = gcd(numerator, denominator)\nreduced_denominator = denominator \/\/ gcd_value\nanswer = reduced_denominator\n```"}
+{"id":"ee8b9e","output":"Обчислити різницю чисел 847 і 129.\n\n```python\nanswer = 847 - 129\n```"}
+{"id":"bf4741","output":"Обчислимо найбільший спільний дільник (НСД) чисел 63 і 81.\n\n```python\nfrom math import gcd\n\nanswer = gcd(63, 81)\n```"}
+{"id":"a969bd","output":"Обчислити добуток чисел 86 і 89.\n\n```python\nanswer = Fraction(86, 1) * Fraction(89, 1)\n```"}
+{"id":"0dfc87","output":"Об'єм куба обчислюється за формулою $ V = a^3 $, де $ a $ — довжина ребра куба. У задачі $ a = 12 $ дм, тому потрібно обчислити $ 12^3 $.\n\n```python\nanswer = Fraction(12, 1) ** 3\n```"}
+{"id":"20188f","output":"Треба обчислити довжину всього маршруту, якщо 60% маршруту становить 6 км. За формулою, якщо p% числа становлять a, то все число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"6\") * Decimal(\"100\") \/ Decimal(\"60\")\n```"}
+{"id":"176d1d","output":"Щоб розв'язати рівняння $ x \\times 15 = 585 $, потрібно знайти невідомий множник $ x $, поділивши 585 на 15.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(585, 15)\n```"}
+{"id":"e59d75","output":"Обчислити різницю між числами 24,39 і 3,6.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"24.39\") - Decimal(\"3.6\")\n```"}
+{"id":"187324","output":"Треба обчислити загальну вартість покупки, враховуючи ціну зошитів і олівців.\n\n```python\nfrom fractions import Fraction\n\n# Ціна одного зошита\nprice_notebook = Fraction(46)\n\n# Кількість зошитів\nquantity_notebook = Fraction(13)\n\n# Ціна одного олівця\nprice_pencil = Fraction(6)\n\n# Кількість олівців\nquantity_pencil = Fraction(13)\n\n# Вартість зошитів\ncost_notebook = price_notebook * quantity_notebook\n\n# Вартість олівців\ncost_pencil = price_pencil * quantity_pencil\n\n# Загальна вартість\nanswer = cost_notebook + cost_pencil\n```"}
+{"id":"437bb9","output":"Щоб знайти середнє арифметичне чисел 16, 18, 23, 21 і 7, потрібно додати ці числа і поділити суму на кількість чисел.\n\n```python\nfrom fractions import Fraction\n\nnumbers = [16, 18, 23, 21, 7]\nsum_numbers = sum(numbers)\ncount_numbers = len(numbers)\naverage = Fraction(sum_numbers, count_numbers)\nanswer = average\n```"}
+{"id":"6af38f","output":"Обчислити суму двох десяткових дробів: 9,7 + 8,9.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"9.7\") + Decimal(\"8.9\")\n```"}
+{"id":"36de65","output":"Обчислити різницю чисел 826 і 299.\n\n```python\nanswer = 826 - 299\n```"}
+{"id":"e38161","output":"Треба обчислити, скільки сантиметрів стрічки лишилося після того, як відрізали 197 см і 231 см з початкової довжини 898 см.\n\n```python\nanswer = Fraction(898) - Fraction(197) - Fraction(231)\n```"}
+{"id":"402916","output":"Треба обчислити, скільки сантиметрів стрічки лишилося після того, як відрізали 157 см і 131 см з початкової довжини 864 см.\n\n```python\nanswer = Fraction(864) - Fraction(157) - Fraction(131)\n```"}
+{"id":"17a88d","output":"Треба знайти неповну частку від ділення 286 на 12, тобто цілу частину результату ділення.\n\n```python\nanswer = 286 \/\/ 12\n```"}
+{"id":"836fe7","output":"Обчислити вираз 48 + 12 × 8, враховуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(48) + Fraction(12) * Fraction(8)\n```"}
+{"id":"fa1e59","output":"Обчислити добуток числа 234,9 на 100.\n\n```python\nanswer = Decimal(\"234.9\") * 100\n```"}
+{"id":"f24839","output":"Треба порахувати, скільки з наведених чисел діляться на 5. Число ділиться на 5, якщо його остання цифра — 0 або 5.\n\n```python\nnumbers = [905, 440, 662, 400, 690, 113, 617, 861]\ncount = sum(1 for num in numbers if num % 5 == 0)\nanswer = count\n```"}
+{"id":"b3000a","output":"Треба обчислити загальну кількість яблук, якщо один пакет містить 22 яблука, а придбали 10 пакетів.\n\n```python\nanswer = Fraction(22, 1) * Fraction(10, 1)\n```"}
+{"id":"30124e","output":"Треба знайти число, якщо його 40% становлять 78. За формулою, якщо p% числа становлять a, то число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"78\") * Decimal(\"100\") \/ Decimal(\"40\")\n```"}
+{"id":"d4f398","output":"Обчислити суму двох цілих чисел: 178 + 293.\n\n```python\nanswer = Fraction(178) + Fraction(293)\n```"}
+{"id":"dfb1dd","output":"Обчислити вираз 73 - 4 × 5, дотримуючи порядок дій: спочатку множення, потім віднімання.\n\n```python\nanswer = 73 - 4 * 5\n```"}
+{"id":"8e0dce","output":"Обчислити добуток чисел 148 і 82.\n\n```python\nanswer = Fraction(148, 1) * Fraction(82, 1)\n```"}
+{"id":"5dc770","output":"Треба знайти середню довжину тіні дерева, додавши всі вимірювання і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\nlengths = [23, 16, 15, 30]\ntotal_length = sum(lengths)\naverage_length = Fraction(total_length, len(lengths))\nanswer = average_length\n```"}
+{"id":"d78253","output":"Треба перевести 2000 кг у тонни. Оскільки 1 тонна = 1000 кг, то потрібно поділити 2000 на 1000.\n\n```python\nanswer = Fraction(2000, 1000)\n```"}
+{"id":"80ab2e","output":"Треба знайти неповну частку від ділення 83 на 3, тобто цілу частину результату ділення з остачею.\n\n```python\nanswer = 83 \/\/ 3\n```"}
+{"id":"42969a","output":"Обчислити суму двох цілих чисел: 475 + 759.\n\n```python\nanswer = Fraction(475) + Fraction(759)\n```"}
+{"id":"7a5d86","output":"Треба знайти найменше спільне кратне (НСК) чисел 63 і 45.\n\n```python\nfrom math import gcd\n\na = 63\nb = 45\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"d9048f","output":"Треба порахувати, скільки з наведених чисел діляться на 10. Число ділиться на 10, якщо його остання цифра — 0.\n\n```python\nnumbers = [951, 955, 918, 370, 720, 269, 453, 890]\ncount = sum(1 for num in numbers if num % 10 == 0)\nanswer = count\n```"}
+{"id":"5678db","output":"Об'єм куба обчислюється за формулою $ V = a^3 $, де $ a $ — довжина ребра куба. У задачі $ a = 12 $ см, тому потрібно обчислити $ 12^3 $.\n\n```python\nanswer = Fraction(12, 1) ** 3\n```"}
+{"id":"950c61","output":"Обчислити, скільки хвилин становить 2220 секунд. Для цього потрібно поділити кількість секунд на 60.\n\n```python\nanswer = Fraction(2220, 60)\n```"}
+{"id":"a36743","output":"Перевести 55 см у міліметри. Оскільки 1 см = 10 мм, потрібно помножити 55 на 10.\n\n```python\nanswer = Fraction(55, 1) * Fraction(10, 1)\n```"}
+{"id":"0c1f82","output":"Обчислити квадрат числа 6, тобто 6².\n\n```python\nanswer = Fraction(6, 1) ** 2\n```"}
+{"id":"8520bf","output":"Обчислити суму двох десяткових дробів: 9,2 + 6,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"9.2\") + Decimal(\"6.8\")\n```"}
+{"id":"fa511f","output":"Треба обчислити кількість зошитів, які залишилися в магазині після того, як привезли додаткові зошити і продали частину з них.\n\n```python\nfrom fractions import Fraction\n\n# Початкова кількість зошитів\ninitial_zoos = Fraction(442)\n\n# Привезли зошити\nadded_zoos = Fraction(131)\n\n# Продали зошити\nsold_zoos = Fraction(527)\n\n# Обчислюємо кількість зошитів, які залишилися\nanswer = initial_zoos + added_zoos - sold_zoos\n```"}
+{"id":"f4f031","output":"Обчислити різницю чисел 351 і 284.\n\n```python\nanswer = 351 - 284\n```"}
+{"id":"8d5c7f","output":"Треба знайти середню довжину тіні дерева, додавши всі вимірювання і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\nlengths = [18, 16, 23, 11]\ntotal_length = sum(lengths)\naverage_length = Fraction(total_length, len(lengths))\nanswer = average_length\n```"}
+{"id":"e41686","output":"Обчислити суму чисел 191 і 269.\n\n```python\nanswer = Fraction(191) + Fraction(269)\n```"}
+{"id":"8c5376","output":"Обчислити суму двох чисел: 259 + 587.\n\n```python\nanswer = Fraction(259) + Fraction(587)\n```"}
+{"id":"5ec0c2","output":"Обчислити суму двох десяткових дробів: 5,8 + 4,3.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"5.8\") + Decimal(\"4.3\")\n```"}
+{"id":"007edc","output":"Обчислимо найбільший спільний дільник (НСД) чисел 180 і 160.\n\n```python\nfrom math import gcd\n\nanswer = gcd(180, 160)\n```"}
+{"id":"dd9a0c","output":"Щоб розв'язати рівняння $ 9 \\times x = 54 $, потрібно знайти невідомий множник $ x $, поділивши 54 на 9.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(54, 9)\n```"}
+{"id":"23b51d","output":"Обчислити добуток числа 3,743 на 1000.\n\n```python\nanswer = Decimal(\"3.743\") * 1000\n```"}
+{"id":"8c4cb3","output":"Треба знайти 60% від числа 535. Для цього потрібно помножити 535 на 60 і поділити на 100.\n\n```python\nanswer = Decimal(\"535\") * Decimal(\"60\") \/ Decimal(\"100\")\n```"}
+{"id":"c302e4","output":"Треба порахувати, скільки з наведених чисел діляться на 3. Число ділиться на 3, якщо сума його цифр ділиться на 3.\n\n```python\nnumbers = [801, 927, 693, 748, 453, 547, 957, 517]\ncount = sum(1 for num in numbers if sum(int(digit) for digit in str(num)) % 3 == 0)\nanswer = count\n```"}
+{"id":"16a3d8","output":"Щоб знайти швидкість руху електрички, потрібно поділити відстань на час.\n\n```python\nfrom fractions import Fraction\n\ndistance = Fraction(104)\ntime = Fraction(2)\nspeed = distance \/ time\nanswer = speed\n```"}
+{"id":"52cdc0","output":"Треба перевести 13 тонн 700 кілограмів у кілограми.\n\n```python\nanswer = 13 * 1000 + 700\n```"}
+{"id":"6872d9","output":"Обчислити різницю чисел 856 і 548.\n\n```python\nanswer = 856 - 548\n```"}
+{"id":"df2986","output":"Обчислити добуток чисел 41 і 34.\n\n```python\nanswer = Fraction(41, 1) * Fraction(34, 1)\n```"}
+{"id":"5620e8","output":"Обчислимо найбільший спільний дільник (НСД) чисел 64 і 48.\n\n```python\nfrom math import gcd\n\nanswer = gcd(64, 48)\n```"}
+{"id":"f6d004","output":"Треба знайти невідоме ділене x у рівнянні x : 5 = 23. За правилом, x = 23 · 5.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(23) * Fraction(5)\n```"}
+{"id":"d73087","output":"Обчислити різницю між двома десятковими дробами: 26,19 - 18,9.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"26.19\") - Decimal(\"18.9\")\n```"}
+{"id":"6a797f","output":"Обчислити, яким числом буде число 19662 після округлення до сотень.\n\n```python\nanswer = Decimal(\"19700\")\n```"}
+{"id":"02eaa9","output":"Обчислити вираз 98 - 8 × 6, дотримуючи порядок дій: спочатку множення, потім віднімання.\n\n```python\nanswer = Fraction(98) - Fraction(8) * Fraction(6)\n```"}
+{"id":"aa3075","output":"Треба перевести 52 дециметри у сантиметри. Оскільки 1 дм = 10 см, то 52 дм = 52 · 10 см.\n\n```python\nanswer = Fraction(52, 1) * Fraction(10, 1)\n```"}
+{"id":"69fd7f","output":"Треба порахувати, скільки з наведених чисел діляться на 5. Число ділиться на 5, якщо його остання цифра — 0 або 5.\n\n```python\nnumbers = [725, 157, 777, 355, 890, 684, 422, 781]\ncount = sum(1 for num in numbers if num % 5 == 0)\nanswer = count\n```"}
+{"id":"a981dd","output":"Треба знайти остачу від ділення 183 на 11.\n\n```python\nanswer = 183 % 11\n```"}
+{"id":"337362","output":"Обчислити добуток чисел 83 і 63.\n\n```python\nanswer = Fraction(83, 1) * Fraction(63, 1)\n```"}
+{"id":"e6c62f","output":"Щоб знайти довжину сторони квадратного аркуша, потрібно визначити квадратний корінь з площі.\n\n```python\nimport math\n\narea = Fraction(256)\nside_length = math.isqrt(area.numerator)\nanswer = side_length\n```"}
+{"id":"e64389","output":"Треба перевести 40000 грамів у кілограми. Оскільки 1 кг = 1000 г, то для перетворення потрібно поділити 40000 на 1000.\n\n```python\nanswer = Fraction(40000, 1000)\n```"}
+{"id":"d22acc","output":"Обчислити, яким числом буде число 4069 після округлення до сотень.\n\n```python\nanswer = Decimal(\"4100\")\n```"}
+{"id":"3c981c","output":"Обчислимо найбільший спільний дільник (НСД) чисел 80 і 112.\n\n```python\nfrom math import gcd\n\nanswer = gcd(80, 112)\n```"}
+{"id":"7c1f91","output":"Обчислити добуток чисел 254 і 28.\n\n```python\nanswer = Fraction(254, 1) * Fraction(28, 1)\n```"}
+{"id":"238eff","output":"Об'єм куба обчислюється за формулою $ V = a^3 $, де $ a $ — довжина ребра куба. У задачі $ a = 6 $ дм, тому потрібно обчислити $ 6^3 $.\n\n```python\nanswer = Fraction(6, 1) ** 3\n```"}
+{"id":"32654e","output":"Треба знайти цілу частину неправильного дробу 11\/3, використовуючи ділення з остачею.\n\n```python\nfrom fractions import Fraction\n\n# Обчислення цілої частини дробу 11\/3\nanswer = Fraction(11, 3) \/\/ 1\n```"}
+{"id":"d324e5","output":"Треба обчислити, скільки з наведених чисел діляться на 9. Число ділиться на 9, якщо сума його цифр ділиться на 9.\n\n```python\nnumbers = [243, 513, 474, 180, 216, 445, 629, 158]\ncount = sum(1 for num in numbers if sum(int(digit) for digit in str(num)) % 9 == 0)\nanswer = count\n```"}
+{"id":"df1cb9","output":"Обчислити вираз 68 + 8 × 5, дотримуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(68) + Fraction(8) * Fraction(5)\n```"}
+{"id":"2dd9de","output":"Об'єм куба обчислюється за формулою $ V = a^3 $, де $ a $ — довжина ребра куба. У задачі $ a = 4 $ м, тому потрібно обчислити $ 4^3 $.\n\n```python\nanswer = Fraction(4, 1) ** 3\n```"}
+{"id":"b21e45","output":"Треба записати неправильний дріб 47\/6 як мішане число, а потім визначити його дробову частину.\n\n```python\nfrom math import gcd\n\nnumerator = 47\ndenominator = 6\n\nwhole_part = numerator \/\/ denominator\nremainder = numerator % denominator\n\nfraction_part = Fraction(remainder, denominator)\n\nanswer = fraction_part\n```"}
+{"id":"e39337","output":"Щоб знайти довжину сторони квадратної ділянки, потрібно визначити квадратний корінь з площі квадрата.\n\n```python\nimport math\n\narea = 676\nside_length = math.isqrt(area)\nanswer = side_length\n```"}
+{"id":"183b60","output":"Обчислити різницю між числами 27,57 і 6,9.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"27.57\") - Decimal(\"6.9\")\n```"}
+{"id":"55bce3","output":"Обчислити, яким числом буде число 468742 після округлення до тисяч.\n\n```python\nanswer = Decimal(\"469000\")\n```"}
+{"id":"969fa2","output":"Обчислити, яким числом буде число 5320 після округлення до тисяч.\n\n```python\nanswer = Decimal(\"5000\")\n```"}
+{"id":"15a535","output":"Обчислити, яким числом буде число 8019 після округлення до десятків.\n\n```python\nanswer = Decimal(\"8020\")\n```"}
+{"id":"39d2ba","output":"Щоб розв'язати рівняння $ 115 : x = 5 $, потрібно знайти невідомий дільник $ x $, використовуючи правило: якщо $ a : x = b $, то $ x = a : b $.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(115, 5)\n```"}
+{"id":"858508","output":"Треба обчислити загальну вартість 8 зошитів, якщо один зошит коштує 52 грн.\n\n```python\nanswer = Fraction(52, 1) * 8\n```"}
+{"id":"7d5ca4","output":"Щоб розв'язати рівняння $70 - x = 41$, потрібно знайти невідомий від'ємник $x$. Для цього віднімемо $41$ від $70$.\n\n```python\nanswer = 70 - 41\n```"}
+{"id":"daaa2c","output":"Треба перевести 43 ц у кілограми. Оскільки 1 ц = 100 кг, то 43 ц = 43 · 100 кг.\n\n```python\nanswer = Fraction(43, 1) * Fraction(100, 1)\n```"}
+{"id":"ee39f4","output":"Щоб розв'язати рівняння $ x + 31 = 404 $, потрібно знайти невідоме число $ x $, віднімаючи 31 від 404.\n\n```python\nanswer = Fraction(404) - Fraction(31)\n```"}
+{"id":"4f0bcb","output":"Щоб розв'язати рівняння $ x - 241 = 283 $, потрібно знайти невідоме число $ x $, додавши 241 до обох частин рівняння.\n\n```python\nanswer = 283 + 241\n```"}
+{"id":"f51ad8","output":"Щоб знайти невідомий від'ємник у рівнянні $701 - x = 385$, потрібно від числа 701 відняти 385.\n\n```python\nanswer = 701 - 385\n```"}
+{"id":"7b6465","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу його основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(1152)\nbase_area = Fraction(96)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"53cf06","output":"Середнє арифметичне чисел 9, 18, 19 і 6 — це сума цих чисел, поділена на їхню кількість.\n\n```python\nfrom fractions import Fraction\n\nnumbers = [9, 18, 19, 6]\nsum_numbers = sum(numbers)\ncount_numbers = len(numbers)\naverage = Fraction(sum_numbers, count_numbers)\nanswer = average\n```"}
+{"id":"1d7a46","output":"Обчислити різницю між числами 19,96 і 16,3.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"19.96\") - Decimal(\"16.3\")\n```"}
+{"id":"4a939d","output":"Треба знайти неповну частку від ділення 193 на 8, тобто цілу частину результату ділення з остачею.\n\n```python\nanswer = 193 \/\/ 8\n```"}
+{"id":"c1611e","output":"Треба перевести 21 тонну у центнери. Оскільки 1 тонна дорівнює 10 центнерам, то 21 тонна дорівнює 21 · 10 центнерам.\n\n```python\nanswer = Fraction(21, 1) * Fraction(10, 1)\n```"}
+{"id":"5b3158","output":"Треба знайти найменше спільне кратне (НСК) чисел 36 і 45.\n\n```python\nfrom math import gcd\n\na = 36\nb = 45\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"5d0b5f","output":"Треба знайти цілу частину неправильного дробу 15\/2, використовуючи ділення з остачею.\n\n```python\nfrom fractions import Fraction\n\n# Обчислення цілої частини дробу 15\/2\nanswer = Fraction(15, 2) \/\/ 1\n```"}
+{"id":"5dac4e","output":"Треба обчислити, скільки зошитів залишилося в магазині після того, як привезли додаткові зошити і продали частину з них.\n\n```python\nfrom fractions import Fraction\n\n# Початкова кількість зошитів\ninitial_zozhits = Fraction(348)\n\n# Привезли зошитів\nadded_zozhits = Fraction(65)\n\n# Продали зошитів\nsold_zozhits = Fraction(56)\n\n# Обчислюємо кількість зошитів, що залишилося\nanswer = initial_zozhits + added_zozhits - sold_zozhits\n```"}
+{"id":"01f316","output":"Треба знайти невідоме ділене x у рівнянні x : 11 = 23. За правилом, x = 23 · 11.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(23) * Fraction(11)\n```"}
+{"id":"957d38","output":"Треба обчислити загальну вартість 13 квитків, якщо один квиток коштує 43 грн.\n\n```python\nanswer = Fraction(43, 1) * 13\n```"}
+{"id":"99fb2c","output":"Треба порахувати, скільки з наведених чисел діляться на 10. Число ділиться на 10, якщо його остання цифра — 0.\n\n```python\nnumbers = [870, 170, 525, 670, 494, 730, 232, 650]\ncount = sum(1 for num in numbers if num % 10 == 0)\nanswer = count\n```"}
+{"id":"fa69ac","output":"Треба перевести 6 метрів у дециметри. Оскільки 1 м = 10 дм, то 6 м = 6 · 10 дм.\n\n```python\nanswer = Fraction(6, 1) * Fraction(10, 1)\n```"}
+{"id":"7ff19a","output":"Треба перевести 5400 см у метри. Оскільки 1 м = 100 см, то для перетворення потрібно поділити 5400 на 100.\n\n```python\nanswer = Fraction(5400, 100)\n```"}
+{"id":"a55c24","output":"Треба знайти середню довжину тіні дерева, додавши всі вимірювання і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\n# Дані\nlengths = [38, 31, 39]\n\n# Обчислення середнього\naverage = Fraction(sum(lengths), len(lengths))\n\nanswer = average\n```"}
+{"id":"2e338a","output":"Обчислити добуток числа 857,1 на 100.\n\n```python\nanswer = Decimal(\"857.1\") * 100\n```"}
+{"id":"4acc73","output":"Треба знайти цілу частину неправильного дробу 57\/10, використовуючи ділення з остачею.\n\n```python\nfrom math import gcd\n\nnumerator = 57\ndenominator = 10\n\nwhole_part = numerator \/\/ denominator\nanswer = whole_part\n```"}
+{"id":"682a99","output":"Треба знайти вихідну ціну товару без знижки, якщо 20% від неї становить 126 грн. За формулою, якщо p% від числа n становить a, то число n дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"126\") * Decimal(\"100\") \/ Decimal(\"20\")\n```"}
+{"id":"1a6688","output":"Треба знайти найменше спільне кратне (НСК) чисел 40 і 32.\n\n```python\nfrom math import gcd\n\na = 40\nb = 32\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"cdeaf6","output":"Треба скоротити дріб 40\/220, знайти чисельник скороченого дробу.\n\n```python\nfrom math import gcd\n\nnumerator = 40\ndenominator = 220\ngcd_value = gcd(numerator, denominator)\nanswer = numerator \/\/ gcd_value\n```"}
+{"id":"a44c82","output":"Обчислити добуток числа 176,2 на 100.\n\n```python\nanswer = Decimal(\"176.2\") * 100\n```"}
+{"id":"bbf7d9","output":"Обчислити вираз 41 + 6 × 6, дотримуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(41) + Fraction(6) * Fraction(6)\n```"}
+{"id":"88467b","output":"Щоб знайти тривалість руху потяга, потрібно поділити загальний шлях на швидкість.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість потяга\nspeed = Fraction(118)\n\n# Загальний шлях\ndistance = Fraction(826)\n\n# Тривалість руху\ntime = distance \/ speed\n\nanswer = time\n```"}
+{"id":"d4ace2","output":"Щоб знайти довжину сторони квадрата, потрібно поділити його периметр на 4.\n\n```python\nfrom fractions import Fraction\n\nperimeter = Fraction(84)\nside_length = perimeter \/ 4\nanswer = side_length\n```"}
+{"id":"8b86d6","output":"Обчислимо найбільший спільний дільник (НСД) чисел 40 і 90.\n\n```python\nfrom math import gcd\n\nanswer = gcd(40, 90)\n```"}
+{"id":"1422fb","output":"Обчислити різницю чисел 782 і 689.\n\n```python\nanswer = 782 - 689\n```"}
+{"id":"cc1ebe","output":"Щоб знайти ціну одного зошита, потрібно поділити загальну суму (98 грн) на кількість зошитів (7).\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(98, 7)\n```"}
+{"id":"21f343","output":"Обчислити різницю чисел 404 і 235.\n\n```python\nanswer = 404 - 235\n```"}
+{"id":"dc2e5a","output":"Щоб знайти невідомий доданок x у рівнянні 224 + x = 421, потрібно від 421 відняти 224.\n\n```python\nanswer = 421 - 224\n```"}
+{"id":"5fc816","output":"Обчислити різницю чисел 655 і 249.\n\n```python\nanswer = 655 - 249\n```"}
+{"id":"e58af8","output":"Треба округлити число 99432 до тисяч. Для цього потрібно подивитися на першу цифру праворуч від тисяч (це цифра 4), яка менша за 5, тому тисячна розряд не змінюється, а всі цифри праворуч замінюються на нулі.\n\n```python\nanswer = Decimal(\"99000\")\n```"}
+{"id":"7875a4","output":"Обчислити добуток чисел 93 і 66.\n\n```python\nanswer = Fraction(93, 1) * Fraction(66, 1)\n```"}
+{"id":"9717e7","output":"Обчислити, яким числом буде число 244173 після округлення до десятків.\n\n```python\nanswer = Decimal(\"244170\")\n```"}
+{"id":"8e09d8","output":"Щоб знайти невідомий доданок x у рівнянні 21 + x = 466, потрібно від 466 відняти 21.\n\n```python\nanswer = Fraction(466) - Fraction(21)\n```"}
+{"id":"df4830","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу його основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(80)\nbase_area = Fraction(10)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"8193bf","output":"Обчислити результат ділення 149 на 100.\n\n```python\nanswer = Fraction(149, 100)\n```"}
+{"id":"1e17b0","output":"Обчислити результат ділення 2030 на 5.\n\n```python\nanswer = Fraction(2030, 1) \/\/ Fraction(5, 1)\n```"}
+{"id":"36e005","output":"Треба перетворити 32 хвилини на секунди. Оскільки 1 хвилина = 60 секунд, то 32 хвилини = 32 * 60 секунд.\n\n```python\nanswer = Fraction(32, 1) * Fraction(60, 1)\n```"}
+{"id":"f16e49","output":"Обчислити вираз 76 - 10 × 7, враховуючи порядок дій: спочатку множення, потім віднімання.\n\n```python\nanswer = 76 - 10 * 7\n```"}
+{"id":"75595a","output":"Щоб знайти довжину сторони квадрата, потрібно поділити його периметр на 4.\n\n```python\nfrom fractions import Fraction\n\nperimeter = Fraction(168)\nside_length = perimeter \/ 4\nanswer = side_length\n```"}
+{"id":"6aa8b0","output":"Обчислити різницю чисел 524 і 279.\n\n```python\nanswer = 524 - 279\n```"}
+{"id":"2839de","output":"Треба перевести 200 см у дециметри. Оскільки 1 дм = 10 см, то для перетворення потрібно поділити 200 на 10.\n\n```python\nanswer = Fraction(200, 10)\n```"}
+{"id":"af943c","output":"Обчислити кількість секунд у 40 хвилинах. Оскільки 1 хвилина = 60 секунд, потрібно помножити 40 на 60.\n\n```python\nanswer = Fraction(40, 1) * Fraction(60, 1)\n```"}
+{"id":"e03373","output":"Треба знайти невідоме ділене x у рівнянні x : 12 = 3. За правилом, x = 3 · 12.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(3) * Fraction(12)\n```"}
+{"id":"e3012e","output":"Обчислити різницю між десятковими дробами 14,31 і 11,6.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"14.31\") - Decimal(\"11.6\")\n```"}
+{"id":"26413f","output":"Треба перевести 310 см у дециметри. Оскільки 1 дм = 10 см, то для перетворення потрібно поділити 310 на 10.\n\n```python\nanswer = Fraction(310, 10)\n```"}
+{"id":"a2b577","output":"Треба знайти найменше спільне кратне (НСК) чисел 18 і 27.\n\n```python\nfrom math import gcd\n\na = 18\nb = 27\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"c14182","output":"Обчислити, яким числом буде число 634756 після округлення до сотень.\n\n```python\nanswer = Decimal(\"634800\")\n```"}
+{"id":"2b0809","output":"Треба знайти 40% від числа 70, що можна обчислити за формулою: p% від числа n дорівнює n · p \/ 100.\n\n```python\nanswer = Decimal(\"70\") * Decimal(\"40\") \/ Decimal(\"100\")\n```"}
+{"id":"585158","output":"Щоб знайти довжину сторони квадратного аркуша, потрібно визначити квадратний корінь з площі.\n\n```python\nimport math\n\narea = Fraction(49, 1)\nside_length = math.isqrt(area.numerator)\nanswer = side_length\n```"}
+{"id":"1c567a","output":"Треба перетворити 3120 секунд на хвилини. Для цього потрібно поділити кількість секунд на 60.\n\n```python\nanswer = Fraction(3120, 60)\n```"}
+{"id":"82b172","output":"Треба знайти найбільше число, на яке можна скоротити дріб 72\/132. Це число — НСД чисельника і знаменника.\n\n```python\nfrom math import gcd\n\nnumerator = 72\ndenominator = 132\nanswer = gcd(numerator, denominator)\n```"}
+{"id":"c1e61f","output":"Треба перевести 17 тонн у кілограми. Оскільки 1 тонна дорівнює 1000 кілограмам, потрібно помножити 17 на 1000.\n\n```python\nanswer = Fraction(17, 1) * Fraction(1000, 1)\n```"}
+{"id":"300acd","output":"Обчислити значення виразу 4³ + 3.\n\n```python\nanswer = Fraction(4**3) + 3\n```"}
+{"id":"fe5499","output":"Треба перевести 15 хвилин 21 секунду в секунди.\n\n```python\nanswer = Fraction(15 * 60 + 21)\n```"}
+{"id":"02c038","output":"Щоб знайти швидкість руху велосипедиста, потрібно поділити відстань на час.\n\n```python\nfrom fractions import Fraction\n\ndistance = Fraction(39)\ntime = Fraction(3)\nspeed = distance \/ time\nanswer = speed\n```"}
+{"id":"50145f","output":"Треба знайти різницю між довжинами двох стежок, тобто відняти довжину другої стежки від довжини першої.\n\n```python\nanswer = Fraction(794) - Fraction(316)\n```"}
+{"id":"8fc372","output":"Обчислити результат ділення 3672 на 9.\n\n```python\nanswer = Fraction(3672, 9)\n```"}
+{"id":"d8e93e","output":"Обчислити результат ділення 22440 на 8.\n\n```python\nanswer = Fraction(22440, 1) \/\/ Fraction(8, 1)\n```"}
+{"id":"6e45b3","output":"Щоб знайти швидкість літака, потрібно поділити відстань на час.\n\n```python\nfrom fractions import Fraction\n\ndistance = Fraction(3300)\ntime = Fraction(5)\nspeed = distance \/ time\nanswer = speed\n```"}
+{"id":"829d70","output":"Треба обчислити загальну кількість зошитів на складі, враховуючи зошити у ящиках і зошити на полиці.\n\n```python\nfrom fractions import Fraction\n\n# Кількість ящиків і зошитів у кожному\nboxes = 8\nzozhits_per_box = 18\n\n# Зошити на полиці\nzozhits_on_shelf = 31\n\n# Обчислення загальної кількості зошитів\ntotal_zozhits = boxes * zozhits_per_box + zozhits_on_shelf\n\nanswer = total_zozhits\n```"}
+{"id":"cd7276","output":"Щоб знайти тривалість руху велосипедиста, потрібно поділити загальний шлях на швидкість.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість велосипедиста\nspeed = Fraction(18)\n\n# Загальний шлях\ndistance = Fraction(36)\n\n# Тривалість руху\ntime = distance \/ speed\n\nanswer = time\n```"}
+{"id":"24530e","output":"Обчислити добуток чисел 483 і 37.\n\n```python\nanswer = Fraction(483, 1) * Fraction(37, 1)\n```"}
+{"id":"e19259","output":"Треба записати неправильний дріб 25\/3 як мішане число і визначити його дробову частину.\n\n```python\nfrom math import gcd\n\nnumerator = 25\ndenominator = 3\n\nwhole_part = numerator \/\/ denominator\nremainder = numerator % denominator\n\nfraction_part = Fraction(remainder, denominator)\n\nanswer = fraction_part\n```"}
+{"id":"73e72e","output":"Об'єм куба обчислюється за формулою $ V = a^3 $, де $ a $ — довжина ребра куба. У задачі $ a = 11 $ м, тому потрібно обчислити $ 11^3 $.\n\n```python\nanswer = Fraction(11, 1) ** 3\n```"}
+{"id":"114a6d","output":"Треба обчислити, скільки стільців у кожному ряду, якщо 40 стільців розставлено порівну у 10 рядів.\n\n```python\nanswer = Fraction(40, 10)\n```"}
+{"id":"59d689","output":"Треба перевести 470 см у дециметри. Оскільки 1 дм = 10 см, то для перетворення потрібно поділити 470 на 10.\n\n```python\nanswer = Fraction(470, 10)\n```"}
+{"id":"8bed5b","output":"Обчислити суму двох десяткових дробів: 3,4 + 9,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"3.4\") + Decimal(\"9.8\")\n```"}
+{"id":"9e266b","output":"Треба порахувати, скільки з наведених чисел діляться на 10. Число ділиться на 10, якщо його остання цифра — 0.\n\n```python\nnumbers = [426, 260, 534, 269, 341, 456, 865, 236]\ncount = sum(1 for num in numbers if num % 10 == 0)\nanswer = count\n```"}
+{"id":"306daf","output":"Треба обчислити довжину всього маршруту, якщо 20% маршруту становить 148 км. За формулою, якщо p% числа становлять a, то все число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"148\") * Decimal(\"100\") \/ Decimal(\"20\")\n```"}
+{"id":"754b82","output":"Треба знайти неповну частку від ділення 249 на 10, тобто цілу частину результату ділення.\n\n```python\nanswer = 249 \/\/ 10\n```"}
+{"id":"9a904b","output":"Перевести 60 центнерів у тонни. Оскільки 1 тонна = 10 центнерів, потрібно поділити 60 на 10.\n\n```python\nanswer = Fraction(60, 10)\n```"}
+{"id":"2e5dc8","output":"Обчислимо найбільший спільний дільник (НСД) чисел 90 і 126.\n\n```python\nfrom math import gcd\n\nanswer = gcd(90, 126)\n```"}
+{"id":"65ed0d","output":"Обчислити суму двох цілих чисел: 869 + 746.\n\n```python\nanswer = Fraction(869) + Fraction(746)\n```"}
+{"id":"adec6f","output":"Обчислити суму чисел 221 і 279.\n\n```python\nanswer = Fraction(221) + Fraction(279)\n```"}
+{"id":"de9330","output":"Обчислити третю степінь числа 4, тобто 4³.\n\n```python\nanswer = Fraction(4, 1) ** 3\n```"}
+{"id":"a988de","output":"Обчислити результат ділення числа 3,935 на 1000.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"3.935\") \/ Decimal(\"1000\")\n```"}
+{"id":"b88fb0","output":"Треба обчислити загальну кількість стільців у залі, враховуючи, що у кожному ряді 24 стільці, а усього 3 ряди.\n\n```python\nanswer = Fraction(24, 1) * Fraction(3, 1)\n```"}
+{"id":"e1dfff","output":"Обчислити результат ділення 5624 на 8.\n\n```python\nanswer = Fraction(5624, 1) \/\/ Fraction(8, 1)\n```"}
+{"id":"bcd728","output":"Треба перевести 20 кг 86 г у грами.\n\n```python\nanswer = 20 * 1000 + 86\n```"}
+{"id":"9d6cd5","output":"Обчисли найбільший спільний дільник (НСД) чисел 70 і 80.\n\n```python\nfrom math import gcd\n\nanswer = gcd(70, 80)\n```"}
+{"id":"9c9925","output":"Обчислити вираз 90 - 11 × 4, виконуючи множення перед відніманням.\n\n```python\nanswer = Fraction(90) - Fraction(11) * Fraction(4)\n```"}
+{"id":"b28a59","output":"Треба перевести 27000 мм у метри. Оскільки 1 м = 1000 мм, то для перетворення потрібно поділити 27000 на 1000.\n\n```python\nanswer = Fraction(27000, 1000)\n```"}
+{"id":"74f09a","output":"Обчислити суму двох цілих чисел: 476 + 604.\n\n```python\nanswer = Fraction(476) + Fraction(604)\n```"}
+{"id":"5f5271","output":"Треба перевести 220 дециметрів у метри. Оскільки 1 м = 10 дм, то для перетворення потрібно поділити 220 на 10.\n\n```python\nanswer = Fraction(220, 10)\n```"}
+{"id":"73025d","output":"Треба обчислити загальну кількість яблук, зібраних з двох яблунь.\n\n```python\nanswer = Fraction(768) + Fraction(43)\n```"}
+{"id":"3bfa9e","output":"Обчислити результат ділення 13612 на 2.\n\n```python\nanswer = Fraction(13612, 1) \/\/ Fraction(2, 1)\n```"}
+{"id":"ae50a5","output":"Треба порахувати, скільки з наведених чисел діляться на 10. Число ділиться на 10, якщо його остання цифра — 0.\n\n```python\nnumbers = [460, 260, 112, 713, 695, 429, 900, 830]\ncount = sum(1 for num in numbers if num % 10 == 0)\nanswer = count\n```"}
+{"id":"8c43dc","output":"Щоб знайти довжину сторони квадрата, потрібно поділити його периметр на 4.\n\n```python\nfrom fractions import Fraction\n\nperimeter = Fraction(236)\nside_length = perimeter \/ 4\nanswer = side_length\n```"}
+{"id":"f1147f","output":"Обчислити значення виразу 4⁵ + 39.\n\n```python\nanswer = Fraction(4**5) + 39\n```"}
+{"id":"4c716f","output":"Обчислити вираз 57 + 16 × 7, виконуючи множення перед додаванням.\n\n```python\nanswer = Fraction(57) + Fraction(16) * Fraction(7)\n```"}
+{"id":"b9d5cc","output":"Обчислити добуток числа 711,8 на 100.\n\n```python\nanswer = Decimal(\"711.8\") * 100\n```"}
+{"id":"e19bdb","output":"Треба обчислити кількість зошитів, які залишилися в магазині після того, як привезли додаткові зошити і продали частину з них.\n\n```python\nfrom fractions import Fraction\n\n# Початкова кількість зошитів\ninitial_zozhiti = Fraction(343)\n\n# Привезли додаткові зошити\nadditional_zozhiti = Fraction(106)\n\n# Продали зошити\nsold_zozhiti = Fraction(210)\n\n# Обчислюємо кількість зошитів, які залишилися\nanswer = initial_zozhiti + additional_zozhiti - sold_zozhiti\n```"}
+{"id":"ed5eeb","output":"Обчислити добуток чисел 97 і 73.\n\n```python\nanswer = Fraction(97, 1) * Fraction(73, 1)\n```"}
+{"id":"426438","output":"Треба знайти неповну частку від ділення 121 на 9, тобто цілу частину результату ділення з остачею.\n\n```python\nanswer = 121 \/\/ 9\n```"}
+{"id":"ad9ea6","output":"Обчислити результат ділення 81324 на 9.\n\n```python\nanswer = Fraction(81324, 9)\n```"}
+{"id":"cabe9d","output":"Обчислити кількість секунд у 6 хвилинах. Оскільки 1 хвилина = 60 секунд, потрібно помножити 6 на 60.\n\n```python\nanswer = Fraction(6, 1) * Fraction(60, 1)\n```"}
+{"id":"78ac05","output":"Треба записати неправильний дріб 29\/5 як мішане число і визначити його дробову частину.\n\n```python\nfrom math import gcd\n\nnumerator = 29\ndenominator = 5\n\nwhole_part = numerator \/\/ denominator\nremainder = numerator % denominator\n\nfraction_part = Fraction(remainder, denominator)\n\nanswer = fraction_part\n```"}
+{"id":"d4b25a","output":"Треба порахувати, скільки з наведених чисел діляться на 2. Число ділиться на 2, якщо його остання цифра парна.\n\n```python\nnumbers = [486, 144, 790, 601, 945, 796, 191, 161]\nanswer = sum(1 for num in numbers if num % 2 == 0)\n```"}
+{"id":"e5e4f9","output":"Щоб знайти тривалість руху бігуна, потрібно поділити загальний шлях на швидкість.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість бігуна\nspeed = Fraction(9)\n\n# Загальний шлях\ndistance = Fraction(99)\n\n# Тривалість руху\ntime = distance \/ speed\n\nanswer = time\n```"}
+{"id":"6a1e86","output":"Обчислити різницю чисел 611 і 178.\n\n```python\nanswer = 611 - 178\n```"}
+{"id":"11cb84","output":"Щоб розв'язати рівняння $ 360 : x = 12 $, потрібно знайти невідомий дільник $ x $, використовуючи правило: якщо $ a : x = b $, то $ x = a : b $.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(360, 12)\n```"}
+{"id":"e90e9f","output":"Треба знайти невідоме ділене x у рівнянні x : 2 = 11. За правилом, x = 11 · 2.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(11) * Fraction(2)\n```"}
+{"id":"53c0d8","output":"Треба обчислити довжину всього маршруту, якщо 50% маршруту становить 162 км. За формулою, якщо p% числа становлять a, то все число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"162\") * Decimal(\"100\") \/ Decimal(\"50\")\n```"}
+{"id":"f1806e","output":"Щоб знайти відстань, яку подолала яхта, потрібно помножити її швидкість на час.\n\n```python\nfrom fractions import Fraction\n\n# швидкість яхти\nspeed = Fraction(14)\n\n# час\ntime = Fraction(2)\n\n# відстань\ndistance = speed * time\n\nanswer = distance\n```"}
+{"id":"c984e3","output":"Обчислити результат ділення 4056 на 8.\n\n```python\nanswer = Fraction(4056, 1) \/\/ Fraction(8, 1)\n```"}
+{"id":"a82ff8","output":"Обчислити різницю між десятковими дробами 30,83 і 23,9.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"30.83\") - Decimal(\"23.9\")\n```"}
+{"id":"aecb9e","output":"Обчислити суму двох десяткових дробів: 1,9 + 8,5.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"1.9\") + Decimal(\"8.5\")\n```"}
+{"id":"a01707","output":"Треба знайти неповну частку від ділення 16 на 3, тобто цілу частину результату ділення з остачею.\n\n```python\nanswer = 16 \/\/ 3\n```"}
+{"id":"ab1ca5","output":"Середнє арифметичне чисел 6, 13 і 11 — це сума цих чисел, поділена на їхню кількість.\n\n```python\nanswer = Fraction(6 + 13 + 11, 3)\n```"}
+{"id":"ca6e3f","output":"Обчислити вираз 58 - 11 × 5, дотримуючи порядок дій: спочатку множення, потім віднімання.\n\n```python\nanswer = Fraction(58) - Fraction(11) * Fraction(5)\n```"}
+{"id":"263328","output":"Треба скоротити дріб 20\/240 повністю і знайти чисельник скороченого дробу.\n\n```python\nfrom math import gcd\n\nnumerator = 20\ndenominator = 240\ngcd_value = gcd(numerator, denominator)\nanswer = numerator \/\/ gcd_value\n```"}
+{"id":"e0ed4a","output":"Обчислити різницю чисел 540 і 423.\n\n```python\nanswer = 540 - 423\n```"}
+{"id":"98d1e3","output":"Обчислити добуток чисел 30 і 88.\n\n```python\nanswer = Fraction(30, 1) * Fraction(88, 1)\n```"}
+{"id":"7506e7","output":"Обчислити вираз 55 + 9 × 4, дотримуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(55) + Fraction(9) * Fraction(4)\n```"}
+{"id":"2818de","output":"Треба обчислити довжину всього маршруту, якщо 25% маршруту становить 191 км. За формулою, якщо p% числа становлять a, то все число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"191\") * Decimal(\"100\") \/ Decimal(\"25\")\n```"}
+{"id":"de6cdf","output":"Щоб знайти довжину сторони квадрата, потрібно визначити квадратний корінь з площі квадрата. Оскільки площа квадрата дорівнює 324 км², то довжина сторони дорівнює √324.\n\n```python\nimport math\n\nanswer = math.isqrt(324)\n```"}
+{"id":"131f04","output":"Обчислити значення виразу 7³ - 18.\n\n```python\nanswer = Fraction(7**3) - 18\n```"}
+{"id":"111aad","output":"Треба знайти найменше спільне кратне (НСК) чисел 45 і 25.\n\n```python\nfrom math import gcd\n\na = 45\nb = 25\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"e4a698","output":"Треба обчислити, скільки м'ячів лишилося після того, як використали 339 з 448.\n\n```python\nanswer = Fraction(448) - Fraction(339)\n```"}
+{"id":"ea01b4","output":"Треба обчислити загальну кількість яблук, зібраних з двох яблунь.\n\n```python\nanswer = Fraction(124) + Fraction(319)\n```"}
+{"id":"5614a0","output":"Треба перетворити 10 см 7 мм у міліметри.\n\n```python\nanswer = Fraction(10 * 10 + 7)\n```"}
+{"id":"76c79a","output":"Обчислити значення виразу 8² - 11.\n\n```python\nanswer = Fraction(8**2) - 11\n```"}
+{"id":"9a19e0","output":"Обчислити, яким числом буде число 90293 після округлення до сотень.\n\n```python\nanswer = Decimal(\"90300\")\n```"}
+{"id":"983225","output":"Треба обчислити, скільки книжок лишилося на полицях після того, як 29 книжок взяли у читачів.\n\n```python\nfrom fractions import Fraction\n\n# Кількість книжок на полицях\ntotal_books = Fraction(10) * Fraction(14)\n\n# Кількість взятих книжок\ntaken_books = Fraction(29)\n\n# Кількість книжок, що залишилося\nanswer = total_books - taken_books\n```"}
+{"id":"ca482b","output":"Обчислити добуток чисел 38 і 52.\n\n```python\nanswer = Fraction(38, 1) * Fraction(52, 1)\n```"}
+{"id":"91b0ea","output":"Середнє арифметичне чисел 35, 36 і 22 — це сума цих чисел, поділена на їхню кількість.\n\n```python\nanswer = Fraction(35 + 36 + 22, 3)\n```"}
+{"id":"4d52f4","output":"Щоб знайти початкову відстань між велосипедистами, потрібно обчислити загальну відстань, яку вони подолали до моменту зустрічі. Для цього знайдемо суму шляхів, які подолали велосипедисти, помноживши їхні швидкості на час.\n\n```python\nfrom fractions import Fraction\n\n# Швидкості велосипедистів\nspeed1 = Fraction(13)\nspeed2 = Fraction(19)\n\n# Час до зустрічі\ntime = Fraction(8)\n\n# Відстань, яку подолав перший велосипедист\ndistance1 = speed1 * time\n\n# Відстань, яку подолав другий велосипедист\ndistance2 = speed2 * time\n\n# Загальна початкова відстань між велосипедистами\nanswer = distance1 + distance2\n```"}
+{"id":"99ff51","output":"Треба порахувати, скільки з наведених чисел діляться на 3. Число ділиться на 3, якщо сума його цифр ділиться на 3.\n\n```python\nnumbers = [629, 272, 837, 643, 705, 168, 887, 102]\ncount = sum(1 for num in numbers if sum(int(digit) for digit in str(num)) % 3 == 0)\nanswer = count\n```"}
+{"id":"72888c","output":"Обчислити, яким числом буде число 17611 після округлення до десятків.\n\n```python\nanswer = Decimal(\"17610\")\n```"}
+{"id":"a68509","output":"Треба знайти цілу частину неправильного дробу 87\/10, використовуючи ділення з остачею.\n\n```python\nfrom math import gcd\n\nnumerator = 87\ndenominator = 10\n\nwhole_part = numerator \/\/ denominator\nanswer = whole_part\n```"}
+{"id":"009235","output":"Треба знайти найменше спільне кратне (НСК) чисел 15 і 6.\n\n```python\nfrom math import gcd\n\na = 15\nb = 6\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"d54660","output":"Обчислити різницю між десятковими дробами 11,56 і 3,1.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"11.56\") - Decimal(\"3.1\")\n```"}
+{"id":"12a292","output":"Треба перевести 52000 мм у метри. Оскільки 1 м = 1000 мм, то для перетворення потрібно поділити 52000 на 1000.\n\n```python\nanswer = Fraction(52000, 1000)\n```"}
+{"id":"a69fce","output":"Обчислити різницю десяткових дробів 7,14 - 4,1.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"7.14\") - Decimal(\"4.1\")\n```"}
+{"id":"650f9d","output":"Треба знайти 25% від числа 552, що можна обчислити за формулою: p% від числа n дорівнює n · p \/ 100.\n\n```python\nanswer = Decimal(\"552\") * Decimal(\"25\") \/ Decimal(\"100\")\n```"}
+{"id":"a5dc58","output":"Обчислити добуток чисел 260 і 96.\n\n```python\nanswer = Fraction(260, 1) * Fraction(96, 1)\n```"}
+{"id":"61b259","output":"Обчислити результат ділення 52236 на 9.\n\n```python\nanswer = Fraction(52236, 9)\n```"}
+{"id":"7879e9","output":"Треба обчислити загальну кількість яблук, враховуючи 12 пакетів по 3 яблука в кожному та 29 окремих яблук.\n\n```python\nfrom fractions import Fraction\n\n# Кількість яблук у пакетах\napples_in_packets = Fraction(12) * Fraction(3)\n\n# Додати окремі яблука\ntotal_apples = apples_in_packets + Fraction(29)\n\nanswer = total_apples\n```"}
+{"id":"d90e01","output":"Обчислити різницю чисел 343 і 107.\n\n```python\nanswer = 343 - 107\n```"}
+{"id":"c351a2","output":"Обчислити квадрат числа 15, тобто 15².\n\n```python\nanswer = Fraction(15, 1) ** 2\n```"}
+{"id":"fce057","output":"Обчислити кількість хвилин у 20 годинах. Для цього потрібно помножити кількість годин на 60.\n\n```python\nanswer = Fraction(20, 1) * Fraction(60, 1)\n```"}
+{"id":"e32159","output":"Щоб розв'язати рівняння $ x - 66 = 248 $, потрібно знайти невідоме $ x $, додавши 66 до обох частин рівняння.\n\n```python\nanswer = 248 + 66\n```"}
+{"id":"367467","output":"Обчислити різницю між десятковими дробами 18,31 і 14,2.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"18.31\") - Decimal(\"14.2\")\n```"}
+{"id":"f79edc","output":"Обчислити суму двох десяткових дробів: 7,5 + 9,5.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"7.5\") + Decimal(\"9.5\")\n```"}
+{"id":"f10b36","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу його основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(288)\nbase_area = Fraction(72)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"fc010c","output":"Треба знайти 60% від числа 295, що рівнозначно множенню 295 на 60 і поділенню результату на 100.\n\n```python\nanswer = Decimal(\"295\") * Decimal(\"60\") \/ Decimal(\"100\")\n```"}
+{"id":"c0a864","output":"Обчислити добуток числа 61,35 на 10.\n\n```python\nanswer = Decimal(\"61.35\") * 10\n```"}
+{"id":"2650b3","output":"Обчислити значення виразу 2³ + 3.\n\n```python\nanswer = Fraction(2**3) + 3\n```"}
+{"id":"4495c0","output":"Обчислити результат ділення 2727 на 9.\n\n```python\nanswer = Fraction(2727, 9)\n```"}
+{"id":"8f3206","output":"Треба скоротити дріб 108\/198, знайти чисельник скороченого дробу.\n\n```python\nfrom math import gcd\n\nnumerator = 108\ndenominator = 198\ngcd_value = gcd(numerator, denominator)\nanswer = numerator \/\/ gcd_value\n```"}
+{"id":"59961c","output":"Треба знайти середню довжину тіні дерева, додавши всі вимірювання і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\nlengths = [15, 12, 19, 21, 13]\ntotal_length = sum(lengths)\naverage_length = Fraction(total_length, len(lengths))\nanswer = average_length\n```"}
+{"id":"69f396","output":"Обчислимо найбільший спільний дільник (НСД) чисел 24 і 64.\n\n```python\nfrom math import gcd\n\nanswer = gcd(24, 64)\n```"}
+{"id":"fe4468","output":"Треба обчислити загальну кількість стільців у залі, якщо в кожному ряді 22 стільці, а усього 6 рядів.\n\n```python\nanswer = Fraction(22, 1) * Fraction(6, 1)\n```"}
+{"id":"b2f53e","output":"Треба порахувати, скільки з наведених чисел діляться на 5. Число ділиться на 5, якщо його остання цифра — 0 або 5.\n\n```python\nnumbers = [170, 387, 745, 314, 764, 389, 729, 706]\ncount = sum(1 for num in numbers if num % 5 == 0)\nanswer = count\n```"}
+{"id":"6ba679","output":"Щоб розв'язати рівняння $ 250 : x = 10 $, потрібно знайти невідомий дільник $ x $, використовуючи правило: якщо $ a : x = b $, то $ x = a : b $.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(250, 10)\n```"}
+{"id":"c1e897","output":"Треба перевести 9 тонн 772 кілограми у кілограми.\n\n```python\nanswer = 9 * 1000 + 772\n```"}
+{"id":"c84c18","output":"Обчислити суму двох десяткових дробів: 6,7 + 8,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"6.7\") + Decimal(\"8.8\")\n```"}
+{"id":"7ad479","output":"Треба знайти найменше спільне кратне (НСК) чисел 36 і 81.\n\n```python\nfrom math import gcd\n\na = 36\nb = 81\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"8b23f0","output":"Обчислити значення виразу 12² + 40.\n\n```python\nanswer = Fraction(12**2) + Fraction(40)\n```"}
+{"id":"564ba8","output":"Треба знайти остачу від ділення 41 на 4.\n\n```python\nanswer = 41 % 4\n```"}
+{"id":"f9b689","output":"Треба перетворити 3300 хвилин у години. Для цього потрібно поділити кількість хвилин на 60, оскільки 1 година = 60 хвилин.\n\n```python\nanswer = Fraction(3300, 60)\n```"}
+{"id":"66ba35","output":"Щоб знайти швидкість руху яхти, потрібно поділити відстань на час.\n\n```python\nfrom fractions import Fraction\n\ndistance = Fraction(70)\ntime = Fraction(5)\nspeed = distance \/ time\nanswer = speed\n```"}
+{"id":"6e9e5c","output":"Треба перетворити 12 км 139 м у метри.\n\n```python\nanswer = 12 * 1000 + 139\n```"}
+{"id":"57c990","output":"Треба обчислити кількість зошитів, які залишилися в магазині після того, як привезли додаткові зошити і продали деякі з них.\n\n```python\nfrom fractions import Fraction\n\n# Початкова кількість зошитів\ninitial_zozhiti = Fraction(494)\n\n# Привезли зошитів\nbrought_zozhiti = Fraction(135)\n\n# Продали зошитів\nsold_zozhiti = Fraction(289)\n\n# Обчислюємо кількість зошитів, які залишилися\nanswer = initial_zozhiti + brought_zozhiti - sold_zozhiti\n```"}
+{"id":"08d68e","output":"Обчислити різницю між двома десятковими дробами: 17,19 - 15,1.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"17.19\") - Decimal(\"15.1\")\n```"}
+{"id":"f54cd1","output":"Обчислити, яким числом буде число 27457 після округлення до тисяч.\n\n```python\nanswer = Decimal(\"27000\")\n```"}
+{"id":"69d529","output":"Обчислимо найбільший спільний дільник (НСД) чисел 70 і 98.\n\n```python\nfrom math import gcd\n\nanswer = gcd(70, 98)\n```"}
+{"id":"a4965c","output":"Щоб розв'язати рівняння $ x + 248 = 676 $, потрібно знайти невідоме число $ x $, віднімаючи $ 248 $ від $ 676 $.\n\n```python\nanswer = 676 - 248\n```"}
+{"id":"f0b5b4","output":"Треба знайти остачу від ділення 191 на 9.\n\n```python\nanswer = 191 % 9\n```"}
+{"id":"acc42b","output":"Треба знайти неповну частку від ділення 118 на 10, тобто цілу частину результату ділення.\n\n```python\nanswer = 118 \/\/ 10\n```"}
+{"id":"94996a","output":"Треба порахувати, скільки з наведених чисел діляться на 3. Число ділиться на 3, якщо сума його цифр ділиться на 3.\n\n```python\nnumbers = [250, 453, 603, 449, 517, 658, 376, 221]\ncount = sum(1 for num in numbers if sum(int(digit) for digit in str(num)) % 3 == 0)\nanswer = count\n```"}
+{"id":"a9f530","output":"Обчислити суму двох цілих чисел: 807 + 757.\n\n```python\nanswer = Fraction(807) + Fraction(757)\n```"}
+{"id":"8eb851","output":"Щоб скоротити дріб 16\/48 повністю, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після цього знаменник скороченого дробу буде відповіддю.\n\n```python\nfrom math import gcd\n\nnumerator = 16\ndenominator = 48\ngcd_value = gcd(numerator, denominator)\nreduced_denominator = denominator \/\/ gcd_value\nanswer = reduced_denominator\n```"}
+{"id":"7d5fc0","output":"Обчислити різницю між десятковими дробами 9,48 і 6,2.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"9.48\") - Decimal(\"6.2\")\n```"}
+{"id":"119581","output":"Обчислимо найбільший спільний дільник (НСД) чисел 48 і 36.\n\n```python\nfrom math import gcd\n\nanswer = gcd(48, 36)\n```"}
+{"id":"74bf58","output":"Обчислити різницю чисел 496 і 147.\n\n```python\nanswer = 496 - 147\n```"}
+{"id":"2d9330","output":"Треба обчислити кількість велосипедів на стоянці після того, як приїхало ще 117 велосипедів, а 497 велосипедів поїхало.\n\n```python\ninitial_bikes = Fraction(419)\narrived_bikes = Fraction(117)\nleft_bikes = Fraction(497)\n\nanswer = initial_bikes + arrived_bikes - left_bikes\n```"}
+{"id":"e913f8","output":"Обчислити вираз 38 + 15 × 7, враховуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(38) + Fraction(15) * Fraction(7)\n```"}
+{"id":"03f338","output":"Обчислити різницю чисел 672 і 159.\n\n```python\nanswer = 672 - 159\n```"}
+{"id":"0747fe","output":"Треба знайти невідоме ділене x у рівнянні x : 3 = 30. За правилом, x = 30 · 3.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(30) * Fraction(3)\n```"}
+{"id":"ef675b","output":"Треба знайти вихідну ціну товару без знижки, якщо 5% від неї становить 31 грн. За формулою, якщо p% числа становлять a, то все число дорівнює a · 100 \/ p.\n\n```python\nanswer = Decimal(\"31\") * Decimal(\"100\") \/ Decimal(\"5\")\n```"}
+{"id":"177dd1","output":"Обчислити різницю десяткових дробів 13,63 - 4,4.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"13.63\") - Decimal(\"4.4\")\n```"}
+{"id":"46af8c","output":"Обчислити, яким числом буде число 22435 після округлення до тисяч.\n\n```python\nanswer = Decimal(\"22000\")\n```"}
+{"id":"a941c3","output":"Обчислити вираз 13 + 19 × 3, дотримуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(13) + Fraction(19) * Fraction(3)\n```"}
+{"id":"8df05f","output":"Обчислити суму двох цілих чисел: 503 + 489.\n\n```python\nanswer = Fraction(503) + Fraction(489)\n```"}
+{"id":"506719","output":"Треба обчислити загальну вартість 9 квитків, якщо один квиток коштує 37 грн.\n\n```python\nanswer = Fraction(37, 1) * 9\n```"}
+{"id":"9e5cf6","output":"Обчислити суму двох десяткових дробів: 8,8 + 2,7.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"8.8\") + Decimal(\"2.7\")\n```"}
+{"id":"0c54f1","output":"Треба знайти найбільше число, на яке можна скоротити дріб 63\/99. Це число — НСД чисельника і знаменника.\n\n```python\nfrom math import gcd\n\nnumerator = 63\ndenominator = 99\nanswer = gcd(numerator, denominator)\n```"}
+{"id":"5a9aad","output":"Щоб знайти відстань, яку подолав літак, потрібно помножити швидкість літака на час його польоту.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість літака\nspeed = Fraction(846)\n\n# Час польоту\ntime = Fraction(6)\n\n# Відстань\ndistance = speed * time\n\nanswer = distance\n```"}
+{"id":"ad2996","output":"Треба знайти найменше спільне кратне (НСК) чисел 8 і 36.\n\n```python\nfrom math import gcd\n\na = 8\nb = 36\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"8a0239","output":"Обчислити результат ділення 32464 на 8.\n\n```python\nanswer = Fraction(32464, 1) \/\/ Fraction(8, 1)\n```"}
+{"id":"469d0e","output":"Треба перевести 13 хвилин 6 секунд у секунди.\n\n```python\nanswer = Fraction(13 * 60 + 6)\n```"}
+{"id":"20ace2","output":"Середнє арифметичне чисел 10, 14 і 21 — це сума цих чисел, поділена на їхню кількість.\n\n```python\nanswer = Fraction(10 + 14 + 21, 3)\n```"}
+{"id":"7344fe","output":"Треба знайти середню температуру повітря за три дні, додавши всі температури і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\ntemperatures = [34, 36, 23]\nsum_temperatures = sum(temperatures)\naverage_temperature = Fraction(sum_temperatures, len(temperatures))\nanswer = average_temperature\n```"}
+{"id":"c07991","output":"Обчислити суму двох десяткових дробів: 7,8 + 9,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"7.8\") + Decimal(\"9.8\")\n```"}
+{"id":"7f6f2a","output":"Щоб знайти відстань, яку подолав пішохід, потрібно помножити швидкість на час.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість пішохода\nspeed = Fraction(70)\n\n# Час\ntime = Fraction(22)\n\n# Відстань\ndistance = speed * time\n\nanswer = distance\n```"}
+{"id":"e4d607","output":"Перевести 26 центнерів у кілограми. Оскільки 1 ц = 100 кг, потрібно помножити 26 на 100.\n\n```python\nanswer = Fraction(26, 1) * Fraction(100, 1)\n```"}
+{"id":"7c57ae","output":"Обчислимо найбільший спільний дільник (НСД) чисел 70 і 56.\n\n```python\nfrom math import gcd\n\nanswer = gcd(70, 56)\n```"}
+{"id":"9a6aa6","output":"Треба знайти найменше спільне кратне (НСК) чисел 20 і 28.\n\n```python\nfrom math import gcd\n\na = 20\nb = 28\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"e6b3e0","output":"Треба скоротити дріб 8\/24 повністю і знайти чисельник скороченого дробу.\n\n```python\nfrom math import gcd\n\nnumerator = 8\ndenominator = 24\ngcd_value = gcd(numerator, denominator)\nreduced_numerator = numerator \/\/ gcd_value\nanswer = reduced_numerator\n```"}
+{"id":"977406","output":"Треба перевести 48000 метрів у кілометри. Оскільки 1 кілометр = 1000 метрів, то для перетворення потрібно поділити 48000 на 1000.\n\n```python\nanswer = Fraction(48000, 1000)\n```"}
+{"id":"3733ef","output":"Обчислити різницю чисел 214 і 138.\n\n```python\nanswer = 214 - 138\n```"}
+{"id":"d03ea6","output":"Обчислити різницю між двома десятковими дробами: 27,13 - 23,1.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"27.13\") - Decimal(\"23.1\")\n```"}
+{"id":"18ac34","output":"Треба знайти невідоме ділене x у рівнянні x : 5 = 2. За правилом, x = 2 · 5.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(2) * Fraction(5)\n```"}
+{"id":"b264b7","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(363)\nbase_area = Fraction(33)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"3e1682","output":"Обчислити, яким числом буде число 415813 після округлення до сотень.\n\n```python\nanswer = Decimal(\"415800\")\n```"}
+{"id":"3e3221","output":"Щоб знайти невідомий доданок x у рівнянні 124 + x = 207, потрібно від 207 відняти 124.\n\n```python\nanswer = 207 - 124\n```"}
+{"id":"372a3e","output":"Треба знайти середню температуру повітря за 5 днів, додавши всі температури і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\ntemperatures = [31, 24, 35, 33, 22]\nsum_temperatures = sum(temperatures)\naverage_temperature = Fraction(sum_temperatures, len(temperatures))\nanswer = average_temperature\n```"}
+{"id":"de9342","output":"Треба знайти найменше спільне кратне (НСК) чисел 81 і 63.\n\n```python\nfrom math import gcd\n\na = 81\nb = 63\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"389644","output":"Треба перевести 9 центнерів 1 кілограм у кілограми.\n\n```python\nfrom fractions import Fraction\n\n# 1 центнер = 100 кг\nanswer = Fraction(9 * 100 + 1)\n```"}
+{"id":"30e614","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу його основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(640)\nbase_area = Fraction(80)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"3982db","output":"Обчислити різницю між десятковими дробами 11,36 і 9,2.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"11.36\") - Decimal(\"9.2\")\n```"}
+{"id":"20cbc7","output":"Треба обчислити, скільки кілограмів яблук у кожному ящику, якщо першого дня зібрали 155 кг яблук, другого дня — 10 кг, а всі яблука порівну розклали у 5 ящиків.\n\n```python\nanswer = Fraction(155 + 10, 5)\n```"}
+{"id":"2f4d87","output":"Щоб знайти відстань, яку подолав плавець, потрібно помножити його швидкість на час.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість плавця: 41 м\/хв\nspeed = Fraction(41)\n\n# Час: 11 хв\ntime = Fraction(11)\n\n# Відстань = швидкість * час\ndistance = speed * time\n\nanswer = distance\n```"}
+{"id":"c6b652","output":"Треба знайти невідоме ділене x у рівнянні x : 6 = 10. За правилом, x = 10 · 6.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(10) * Fraction(6)\n```"}
+{"id":"dcbddc","output":"Треба обчислити, скільки дерев залишилося в саду після того, як впало 719 дерев з початкової кількості 826 дерев.\n\n```python\nanswer = Fraction(826) - Fraction(719)\n```"}
+{"id":"1ef5d5","output":"Обчислити результат ділення 42546 на 7.\n\n```python\nanswer = Fraction(42546, 7)\n```"}
+{"id":"0a1dc8","output":"Щоб розв'язати рівняння $ x - 335 = 386 $, потрібно знайти невідоме число $ x $, додавши 335 до обох частин рівняння.\n\n```python\nanswer = 386 + 335\n```"}
+{"id":"fc0669","output":"Щоб розв'язати рівняння $ x - 360 = 82 $, потрібно знайти невідоме $ x $, додавши 360 до обох частин рівняння.\n\n```python\nanswer = 82 + 360\n```"}
+{"id":"068c8f","output":"Обчислити суму двох десяткових дробів: 7,9 + 9,4.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"7.9\") + Decimal(\"9.4\")\n```"}
+{"id":"fb759e","output":"Обчислити суму двох цілих чисел: 713 + 757.\n\n```python\nanswer = Fraction(713) + Fraction(757)\n```"}
+{"id":"a6b12d","output":"Щоб знайти невідомий від'ємник у рівнянні $176 - x = 157$, потрібно від числа 176 відняти 157.\n\n```python\nanswer = Fraction(176) - Fraction(157)\n```"}
+{"id":"4041f5","output":"Обчислити суму двох чисел: 529 + 411.\n\n```python\nanswer = Fraction(529) + Fraction(411)\n```"}
+{"id":"1f40dc","output":"Треба знайти цілу частину неправильного дробу 26\/3, використовуючи ділення з остачею.\n\n```python\nfrom fractions import Fraction\n\n# Обчислення цілої частини дробу 26\/3\nanswer = Fraction(26, 3) \/\/ 1\n```"}
+{"id":"497dc1","output":"Треба знайти найменше спільне кратне (НСК) чисел 25 і 10.\n\n```python\nfrom math import gcd\n\na = 25\nb = 10\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"3075ea","output":"Обчислити різницю між числами 22,34 і 1,5.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"22.34\") - Decimal(\"1.5\")\n```"}
+{"id":"18f6e7","output":"Треба перетворити 3 метри 2 дециметри на дециметри.\n\n```python\nanswer = Fraction(3 * 10 + 2)\n```"}
+{"id":"c87037","output":"Щоб скоротити дріб 18\/27 повністю, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після скорочення знаменник дробу буде відповіддю.\n\n```python\nfrom math import gcd\n\nnumerator = 18\ndenominator = 27\ngcd_value = gcd(numerator, denominator)\nreduced_denominator = denominator \/\/ gcd_value\nanswer = reduced_denominator\n```"}
+{"id":"997c34","output":"Щоб знайти середнє значення об'єму води в одному відрі, потрібно знайти суму об'ємів води у всіх відрах і поділити її на кількість відрів.\n\n```python\nfrom fractions import Fraction\n\nvolumes = [7, 3, 4, 14, 17]\ntotal_volume = sum(volumes)\nnumber_of_buckets = len(volumes)\naverage_volume = Fraction(total_volume, number_of_buckets)\nanswer = average_volume\n```"}
+{"id":"8318e1","output":"Обчислити добуток числа 860,4 на 1000.\n\n```python\nanswer = Decimal(\"860.4\") * 1000\n```"}
+{"id":"dc1ff4","output":"Обчислимо найбільший спільний дільник (НСД) чисел 16 і 24.\n\n```python\nfrom math import gcd\n\nanswer = gcd(16, 24)\n```"}
+{"id":"914fe8","output":"Обчислити вираз 15 + 9 × 8, враховуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(15) + Fraction(9) * Fraction(8)\n```"}
+{"id":"5814b5","output":"Обчислити різницю чисел 520 і 133.\n\n```python\nanswer = 520 - 133\n```"}
+{"id":"e2cbbb","output":"Обчислити суму двох цілих чисел: 739 + 656.\n\n```python\nanswer = Fraction(739) + Fraction(656)\n```"}
+{"id":"7e1680","output":"Треба обчислити, скільки кілометрів туристи пройшли, якщо вони пройшли 20% від загальної довжини маршруту 345 км.\n\n```python\nanswer = Decimal(\"345\") * Decimal(\"20\") \/ Decimal(\"100\")\n```"}
+{"id":"5a7cfe","output":"Обчислити, яким числом буде число 93057 після округлення до сотень.\n\n```python\nanswer = Decimal(\"93000\")\n```"}
+{"id":"f69299","output":"Щоб скоротити дріб 16\/176 повністю, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після цього знаменник скороченого дробу буде відповіддю.\n\n```python\nfrom math import gcd\n\nnumerator = 16\ndenominator = 176\ngcd_value = gcd(numerator, denominator)\nreduced_denominator = denominator \/\/ gcd_value\nanswer = reduced_denominator\n```"}
+{"id":"51478b","output":"Обчислити добуток чисел 117 і 35.\n\n```python\nanswer = Fraction(117, 1) * Fraction(35, 1)\n```"}
+{"id":"e858e7","output":"Треба обчислити середнє значення об'єму води в одному відрі, додавши всі об'єми води і поділивши суму на кількість відрів.\n\n```python\nfrom fractions import Fraction\n\nvolumes = [12, 16, 10, 6]\ntotal_volume = sum(volumes)\nnumber_of_buckets = len(volumes)\naverage_volume = Fraction(total_volume, number_of_buckets)\nanswer = average_volume\n```"}
+{"id":"6e762f","output":"Треба знайти невідомий дільник у рівнянні $ 161 : x = 7 $, тобто обчислити $ x = 161 : 7 $.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(161, 7)\n```"}
+{"id":"cb48f2","output":"Щоб скоротити дріб 6\/54 повністю, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після скорочення знаменник дробу буде відповіддю.\n\n```python\nfrom math import gcd\n\nnumerator = 6\ndenominator = 54\ngcd_value = gcd(numerator, denominator)\nreduced_denominator = denominator \/\/ gcd_value\nanswer = reduced_denominator\n```"}
+{"id":"b6d536","output":"Щоб розв'язати рівняння $ x - 261 = 380 $, потрібно знайти невідоме $ x $, додавши 261 до обох частин рівняння.\n\n```python\nanswer = 380 + 261\n```"}
+{"id":"865dbe","output":"Щоб знайти знижку, потрібно обчислити 5% від ціни товару, яка становить 620 грн.\n\n```python\nanswer = Decimal(\"620\") * Decimal(\"5\") \/ Decimal(\"100\")\n```"}
+{"id":"6cb984","output":"Треба знайти найбільше число, на яке можна скоротити дріб 15\/60. Це число — НСД чисельника і знаменника.\n\n```python\nfrom math import gcd\n\nnumerator = 15\ndenominator = 60\nanswer = gcd(numerator, denominator)\n```"}
+{"id":"041279","output":"Треба знайти середню температуру повітря за три дні, додавши всі температури і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\ntemperatures = [37, 32, 36]\nsum_temperatures = sum(temperatures)\naverage_temperature = Fraction(sum_temperatures, len(temperatures))\nanswer = average_temperature\n```"}
+{"id":"292956","output":"Обчислити добуток числа 774,4 на 1000.\n\n```python\nanswer = Decimal(\"774.4\") * 1000\n```"}
+{"id":"a945e7","output":"Обчислити суму двох десяткових дробів: 3,4 + 8,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"3.4\") + Decimal(\"8.8\")\n```"}
+{"id":"f00c9c","output":"Щоб розв'язати рівняння $ x + 21 = 220 $, потрібно знайти невідоме число $ x $, віднімаючи 21 від 220.\n\n```python\nanswer = Fraction(220) - Fraction(21)\n```"}
+{"id":"d76bc4","output":"Обчислити результат ділення числа 96,51 на 100.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"96.51\") \/ Decimal(\"100\")\n```"}
+{"id":"9677e5","output":"Треба знайти 50% від числа 422, що рівнозначно множенню числа на 50 і поділенню результату на 100.\n\n```python\nanswer = Decimal(\"422\") * Decimal(\"50\") \/ Decimal(\"100\")\n```"}
+{"id":"94aa24","output":"Щоб знайти відстань, яку подолав автобус, потрібно помножити швидкість на час.\n\n```python\nfrom fractions import Fraction\n\n# Швидкість автобуса\nspeed = Fraction(44)\n\n# Час руху\ntime = Fraction(4)\n\n# Відстань\ndistance = speed * time\n\nanswer = distance\n```"}
+{"id":"4a0367","output":"Щоб знайти швидкість руху яхти, потрібно поділити відстань на час.\n\n```python\nfrom fractions import Fraction\n\ndistance = Fraction(72)\ntime = Fraction(6)\nspeed = distance \/ time\nanswer = speed\n```"}
+{"id":"a0c5b2","output":"Обчислити добуток чисел 180 і 83.\n\n```python\nanswer = Fraction(180, 1) * Fraction(83, 1)\n```"}
+{"id":"f8e1b2","output":"Треба знайти середню довжину тіні дерева, додавши всі вимірювання і поділивши суму на кількість днів.\n\n```python\nfrom fractions import Fraction\n\n# Дані\nlengths = [41, 36, 40]\n\n# Обчислення середнього\naverage = Fraction(sum(lengths), len(lengths))\n\nanswer = average\n```"}
+{"id":"34c778","output":"Щоб розв'язати рівняння $ 11 \\times x = 286 $, потрібно знайти невідомий множник $ x $, поділивши 286 на 11.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(286, 11)\n```"}
+{"id":"785490","output":"Обчислити суму двох цілих чисел: 495 + 127.\n\n```python\nanswer = Fraction(495) + Fraction(127)\n```"}
+{"id":"bb811c","output":"Обчислити, яким числом буде число 2971 після округлення до десятків.\n\n```python\nanswer = Decimal(\"2970\")\n```"}
+{"id":"a97fee","output":"Обчислити результат ділення 2709 на 3.\n\n```python\nanswer = Fraction(2709, 1) \/\/ Fraction(3, 1)\n```"}
+{"id":"6f59c5","output":"Обчислити, скільки хвилин становить 2700 секунд. Для цього потрібно поділити кількість секунд на 60.\n\n```python\nanswer = Fraction(2700, 60)\n```"}
+{"id":"eab297","output":"Обчислити результат ділення числа 3,139 на 100.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"3.139\") \/ 100\n```"}
+{"id":"a0aaaa","output":"Треба перевести 5500 кг у центнери. Оскільки 1 тонна дорівнює 100 кг, а 1 центнер дорівнює 100 кг, то 1 тонна дорівнює 10 центнерам. Отже, 5500 кг дорівнює 5500 \/ 100 центнерам.\n\n```python\nanswer = Fraction(5500, 100)\n```"}
+{"id":"d4c09d","output":"Треба обчислити, скільки з наведених чисел діляться на 9. Число ділиться на 9, якщо сума його цифр ділиться на 9.\n\n```python\nnumbers = [450, 497, 485, 729, 629, 747, 300, 538]\ncount = sum(1 for num in numbers if sum(int(digit) for digit in str(num)) % 9 == 0)\nanswer = count\n```"}
+{"id":"75572b","output":"Треба перевести 490 центнерів у тонни. Оскільки 1 тонна = 10 центнерів, то потрібно поділити 490 на 10.\n\n```python\nanswer = Fraction(490, 10)\n```"}
+{"id":"253676","output":"Обчислити результат ділення 610 на 2.\n\n```python\nanswer = Fraction(610, 1) \/\/ Fraction(2, 1)\n```"}
+{"id":"283a75","output":"Щоб знайти довжину сторони квадрата, потрібно поділити його периметр на 4.\n\n```python\nfrom fractions import Fraction\n\nperimeter = Fraction(124)\nside_length = perimeter \/ 4\nanswer = side_length\n```"}
+{"id":"ecbf31","output":"Треба знайти остачу від ділення 92 на 3.\n\n```python\nanswer = 92 % 3\n```"}
+{"id":"975cd6","output":"Треба знайти остачу від ділення 179 на 7.\n\n```python\nanswer = 179 % 7\n```"}
+{"id":"77908a","output":"Обчислити добуток числа 4,544 на 100.\n\n```python\nanswer = Decimal(\"4.544\") * 100\n```"}
+{"id":"eeb18e","output":"Обчислимо найбільший спільний дільник (НСД) чисел 8 і 12.\n\n```python\nfrom math import gcd\n\nanswer = gcd(8, 12)\n```"}
+{"id":"82228a","output":"Треба обчислити загальну кількість стільців на складі після того, як привезли додаткові стільці.\n\n```python\nanswer = Fraction(754) + Fraction(276)\n```"}
+{"id":"44abbd","output":"Обчислити значення виразу 9³ - 14.\n\n```python\nanswer = Fraction(9**3) - 14\n```"}
+{"id":"fe2426","output":"Треба перевести 56 тонн у кілограми. Оскільки 1 тонна дорівнює 1000 кілограмам, потрібно помножити 56 на 1000.\n\n```python\nanswer = Fraction(56, 1) * Fraction(1000, 1)\n```"}
+{"id":"529a3e","output":"Обчислити результат ділення числа 162,4 на 100.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"162.4\") \/ Decimal(\"100\")\n```"}
+{"id":"320be3","output":"Обчислити суму двох десяткових дробів: 2,8 + 9,3.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"2.8\") + Decimal(\"9.3\")\n```"}
+{"id":"3a4a7d","output":"Треба перевести 17 хвилин 37 секунд у секунди.\n\n```python\nanswer = Fraction(17 * 60 + 37)\n```"}
+{"id":"0c5603","output":"Обчислити суму двох десяткових дробів: 9,4 + 9,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"9.4\") + Decimal(\"9.8\")\n```"}
+{"id":"d6ecf6","output":"Обчислити добуток чисел 491 і 39.\n\n```python\nanswer = Fraction(491, 1) * Fraction(39, 1)\n```"}
+{"id":"84d9ab","output":"Обчислити результат ділення 2036 на 4.\n\n```python\nanswer = Fraction(2036, 1) \/\/ Fraction(4, 1)\n```"}
+{"id":"674a60","output":"Треба обчислити різницю між кількістю моркви, зібраною з першої та другої грядки, тобто знайти різницю між 355 і 311.\n\n```python\nanswer = Fraction(355) - Fraction(311)\n```"}
+{"id":"1bd785","output":"Треба обчислити, скільки книжок лишилося на полицях після того, як 22 книжки були взяті читачами.\n\n```python\nfrom fractions import Fraction\n\n# Кількість полиць\nshelves = 5\n# Кількість книжок на полиці\nbooks_per_shelf = 22\n# Кількість взятих книжок\ntaken_books = 22\n\n# Загальна кількість книжок\ntotal_books = shelves * books_per_shelf\n\n# Кількість книжок, що залишилося\nremaining_books = total_books - taken_books\n\nanswer = remaining_books\n```"}
+{"id":"1db1c5","output":"Треба обчислити, скільки кілограмів борошна лишилося після додавання та використання.\n\n```python\nfrom fractions import Fraction\n\n# Початкова кількість борошна\ninitial_wheat = Fraction(364)\n\n# Додане борошно\nadded_wheat = Fraction(104)\n\n# Використане борошно\nused_wheat = Fraction(314)\n\n# Обчислення залишеного борошна\nremaining_wheat = initial_wheat + added_wheat - used_wheat\n\nanswer = remaining_wheat\n```"}
+{"id":"445db5","output":"Обчислити вираз 81 + 7 × 5, дотримуючи порядок дій: спочатку множення, потім додавання.\n\n```python\nanswer = Fraction(81) + Fraction(7) * Fraction(5)\n```"}
+{"id":"60c700","output":"Треба порахувати, скільки з наведених чисел діляться на 5. Число ділиться на 5, якщо його остання цифра — 0 або 5.\n\n```python\nnumbers = [861, 907, 326, 509, 240, 245, 753, 616]\ncount = sum(1 for num in numbers if num % 5 == 0)\nanswer = count\n```"}
