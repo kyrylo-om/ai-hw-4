@@ -150,35 +150,27 @@ def llama_cpp_source(tag: str, dest: Path) -> Path:
     return target
 
 
-def merge_and_convert(model_id: str, adapter_dir: Path, out_gguf: Path, llama_cpp_dir: Path,
-                      outtype: str = "q8_0", keep_merged: bool = False) -> Path:
-    """Merge the LoRA adapter into the base weights and convert the result to a GGUF file."""
-    import torch
-    from peft import PeftModel
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+def convert_lora(model_id: str, adapter_dir: Path, out_gguf: Path, llama_cpp_dir: Path) -> Path:
+    """Convert a PEFT LoRA adapter to a GGUF adapter (f16) for `llama-server --lora`.
+
+    The adapter is deliberately NOT merged into the base weights. The LoRA updates are ~1e-4 per weight,
+    smaller than the rounding step of bf16 (~4e-4 for a weight of 0.05) and of Q8_0 (~8e-4), so a merged
+    and quantized model loses most of the fine-tuning. llama.cpp applies a separate adapter at runtime
+    (W·x + B·A·x · alpha/r) on top of the unchanged Q8_0 base model, so nothing is rounded away.
+    """
+    import tempfile
+
+    from huggingface_hub import hf_hub_download
 
     out_gguf = Path(out_gguf)
-    merged_dir = out_gguf.parent / f"{out_gguf.stem}_merged_hf"
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    model = AutoModelForCausalLM.from_pretrained(model_id, dtype=torch.bfloat16, device_map={"": device})
-    model = PeftModel.from_pretrained(model, adapter_dir).merge_and_unload()
-    model.save_pretrained(merged_dir)
-    AutoTokenizer.from_pretrained(model_id).save_pretrained(merged_dir)
-    del model
-
-    # convert_hf_to_gguf.py needs config files (e.g. tokenizer.model) that save_pretrained may not write
-    from huggingface_hub import snapshot_download
-
-    base_files = Path(snapshot_download(model_id, allow_patterns=["*.json", "*.model", "*.txt", "*.jinja"]))
-    for f in base_files.iterdir():
-        if f.is_file() and not (merged_dir / f.name).exists():
-            shutil.copy(f, merged_dir / f.name)
-
-    cmd = [sys.executable, str(Path(llama_cpp_dir) / "convert_hf_to_gguf.py"), str(merged_dir),
-           "--outfile", str(out_gguf), "--outtype", outtype]
-    result = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    out_gguf.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as base_dir:
+        # The converter only needs the base model's config.json. A folder with a weight index but no
+        # weight files would make it fail, so the config is copied alone.
+        shutil.copy(hf_hub_download(model_id, "config.json"), Path(base_dir) / "config.json")
+        cmd = [sys.executable, str(Path(llama_cpp_dir) / "convert_lora_to_gguf.py"), str(adapter_dir),
+               "--base", base_dir, "--outfile", str(out_gguf), "--outtype", "f16"]
+        result = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if result.returncode != 0:
-        raise RuntimeError(f"GGUF conversion failed:\n{result.stdout[-2000:]}\n{result.stderr[-3000:]}")
-    if not keep_merged:
-        shutil.rmtree(merged_dir)
-    return Path(out_gguf)
+        raise RuntimeError(f"LoRA conversion failed:\n{result.stdout[-2000:]}\n{result.stderr[-3000:]}")
+    return out_gguf

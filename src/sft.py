@@ -73,5 +73,5 @@ bf16, loss on the solution tokens only.
 |---|---|
 {table}
 
-All rows: llama.cpp, GGUF Q8_0, greedy decoding.
+All rows: llama.cpp, GGUF Q8_0 base model (fine-tuned rows: + this adapter in f16, applied at runtime), greedy decoding.
 """
