@@ -1,0 +1,20 @@
+{"id":"f68ddd","output":"Треба обчислити різницю десяткових дробів: 11,65 - 3,9.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"11.65\") - Decimal(\"3.9\")\n```"}
+{"id":"ea1468","output":"Обчислити кількість хвилин у 12 годинах 24 хвилинах.\n\n```python\nanswer = 12 * 60 + 24\n```"}
+{"id":"59a4d8","output":"Щоб відповісти на запитання, потрібно визначити, скільки з наведених чисел діляться на 9. Число ділиться на 9, якщо сума його цифр ділиться на 9.\n\n```python\nfrom math import gcd\n\nnumbers = [927, 585, 484, 912, 989, 792, 981, 675]\ncount = 0\n\nfor num in numbers:\n    digit_sum = sum(int(d) for d in str(num))\n    if digit_sum % 9 == 0:\n        count += 1\n\nanswer = count\n```"}
+{"id":"b464c5","output":"Треба обчислити суму чисел 139 і 483.\n\n```python\nanswer = Fraction(139, 1) + Fraction(483, 1)\n```"}
+{"id":"19cada","output":"Обчислити добуток чисел 88 і 72.\n\n```python\nanswer = Fraction(88, 1) * Fraction(72, 1)\n```"}
+{"id":"bfd4d9","output":"Щоб знайти загальну кількість груш у всіх кошиках, потрібно помножити кількість груш у одного кошика на кількість кошиків.\n\n```python\nanswer = Fraction(36, 1) * Fraction(12, 1)\n```"}
+{"id":"5b9a38","output":"Обчисли найбільший спільний дільник (НСД) чисел 70 і 30.\n\n```python\nfrom math import gcd\n\nanswer = gcd(70, 30)\n```"}
+{"id":"b56fb0","output":"Треба знайти найменше спільне кратне чисел 8 і 14. Найменше спільне кратне (НСК) — це найменше число, яке ділиться на обидва числа без остачі.\n\n```python\nfrom math import gcd\n\na = 8\nb = 14\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"277b5b","output":"Обчислити результат ділення 42028 на 7.\n\n```python\nanswer = Fraction(42028, 7)\n```"}
+{"id":"d39318","output":"Обчислити результат ділення 48,76 на 1000.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"48.76\") \/ Decimal(\"1000\")\n```"}
+{"id":"defe52","output":"Обчислимо загальну кількість зошитів на складі, враховуючи ящики з зошитами та зошити, що знаходяться просто на полиці.\n\n```python\nfrom fractions import Fraction\n\n# Кількість ящиків та зошитів у кожному\nboxes = 12\nzoo_per_box = 24\n\n# Зошити на полиці\nzoo_on_shelf = 22\n\n# Обчислюємо загальну кількість зошитів\ntotal_zoo = boxes * zoo_per_box + zoo_on_shelf\nanswer = total_zoo\n```"}
+{"id":"93043f","output":"Треба обчислити суму двох десяткових дробів: 4,9 + 5,8.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"4.9\") + Decimal(\"5.8\")\n```"}
+{"id":"c6653c","output":"Треба знайти цілу частину неправильного дробу 52\/9, тобто виконати ділення з остачею і отримати неповну частку.\n\n```python\nfrom fractions import Fraction\n\n# Обчислення цілої частини дробу 52\/9\nanswer = 52 \/\/ 9\n```"}
+{"id":"513c69","output":"Щоб розв'язати рівняння $ x + 72 = 439 $, потрібно знайти невідоме $ x $, віднімаючи 72 від 439.\n\n```python\nanswer = Fraction(439, 1) - Fraction(72, 1)\n```"}
+{"id":"4943e7","output":"Щоб знайти тривалість руху електрички, потрібно поділити загальний шлях на швидкість. Виконаємо ділення 153 на 51.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(153, 51)\n```"}
+{"id":"83f713","output":"Обчислити, яким числом буде число 774802 після округлення до сотень.\n\n```python\nanswer = Decimal(\"774800\")\n```"}
+{"id":"d60c7b","output":"Треба обчислити добуток числа 30,08 на 10.\n\n```python\nfrom decimal import Decimal\n\nanswer = Decimal(\"30.08\") * 10\n```"}
+{"id":"6c34a5","output":"Обчислимо середню температуру повітря за 4 дні, додавши всі температури і поділивши на кількість днів.\n\n```python\nfrom fractions import Fraction\n\ntemperatures = [24, 27, 30, 35]\naverage = sum(temperatures) \/ len(temperatures)\nanswer = average\n```"}
+{"id":"bf71ca","output":"Треба знайти неповну частку від ділення 79 на 11. Неповна частка — це ціла частина від ділення, яку можна отримати за допомогою операції ділення зі зсувом вниз (`\/\/`).\n\n```python\nanswer = 79 \/\/ 11\n```"}
+{"id":"e9e646","output":"Треба обчислити різницю десяткових дробів: 18,62 - 7,4.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"18.62\") - Decimal(\"7.4\")\n```"}

@@ -1,0 +1,20 @@
+{"id":"46af8c","output":"Округлити число 22435 до тисяч. Для цього потрібно поділити число на 1000, отримати неповну частку, а потім помножити її на 1000.\n\n```python\nanswer = (22435 \/\/ 1000) * 1000\n```"}
+{"id":"8b86d6","output":"Треба знайти найбільший спільний дільник чисел 40 і 90.\n\n```python\nfrom math import gcd\n\nanswer = gcd(40, 90)\n```"}
+{"id":"34c778","output":"Щоб розв'язати рівняння $11 \\times x = 286$, потрібно знайти невідомий множник $x$, поділивши $286$ на $11$.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(286, 11)\n```"}
+{"id":"3075ea","output":"Обчислити різницю між десятковими дробами 22,34 і 1,5.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"22.34\") - Decimal(\"1.5\")\n```"}
+{"id":"de9330","output":"Обчислити значення степеня 4³.\n\n```python\nanswer = Fraction(4, 1) ** 3\n```"}
+{"id":"d22acc","output":"Обчислити, яким буде число 4069 після округлення до сотень.\n\n```python\nanswer = 4069 \/\/ 100 * 100\n```"}
+{"id":"b264b7","output":"Щоб знайти висоту прямокутного паралелепіпеда, потрібно поділити об'єм на площу основи.\n\n```python\nfrom fractions import Fraction\n\nvolume = Fraction(363)\nbase_area = Fraction(33)\nheight = volume \/ base_area\nanswer = height\n```"}
+{"id":"6872d9","output":"Обчислити різницю чисел 856 і 548.\n\n```python\nanswer = 856 - 548\n```"}
+{"id":"674a60","output":"Треба знайти різницю між кількістю зібраної моркви з першої і другої грядки, тобто відняти 311 від 355.\n\n```python\nanswer = Fraction(355) - Fraction(311)\n```"}
+{"id":"7a5d86","output":"Щоб знайти найменше спільне кратне (НСК) чисел 63 і 45, потрібно обчислити найменше натуральне число, яке ділиться на обидва числа без остачі.\n\n```python\nfrom math import gcd\n\na = 63\nb = 45\nlcm = a * b \/\/ gcd(a, b)\nanswer = lcm\n```"}
+{"id":"e4a698","output":"Треба обчислити, скільки м'ячів лишилося після того, як використали 339 з 448 м'ячів.\n\n```python\nanswer = Fraction(448, 1) - Fraction(339, 1)\n```"}
+{"id":"177dd1","output":"Обчислити різницю між десятковими дробами 13,63 і 4,4.\n\n```python\nfrom decimal import Decimal\nanswer = Decimal(\"13.63\") - Decimal(\"4.4\")\n```"}
+{"id":"fce057","output":"Обчислимо, скільки хвилин становить 20 годин. Оскільки 1 година = 60 хвилин, то 20 годин дорівнює 20 · 60 хвилин.\n\n```python\nanswer = Fraction(20, 1) * Fraction(60, 1)\n```"}
+{"id":"11cb84","output":"Треба знайти невідомий дільник у рівнянні 360 : x = 12. За правилом, якщо a : x = b, то x = a : b.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(360, 1) \/ Fraction(12, 1)\n```"}
+{"id":"4495c0","output":"Обчислити результат ділення 2727 на 9.\n\n```python\nanswer = Fraction(2727, 9)\n```"}
+{"id":"dd9a0c","output":"Щоб розв'язати рівняння $ 9 \\times x = 54 $, потрібно знайти невідомий множник $ x $, поділивши 54 на 9.\n\n```python\nfrom fractions import Fraction\n\nanswer = Fraction(54, 1) \/ Fraction(9, 1)\n```"}
+{"id":"e6b3e0","output":"Щоб скоротити дріб 8\/24 повністю, потрібно знайти найбільший спільний дільник (НСД) чисельника і знаменника, а потім поділити обидва числа на цей НСД. Після цього знайти чисельник скороченого дробу.\n\n```python\nfrom math import gcd\n\nnumerator = 8\ndenominator = 24\ngcd_value = gcd(numerator, denominator)\nsimplified_numerator = numerator \/\/ gcd_value\nanswer = simplified_numerator\n```"}
+{"id":"7c57ae","output":"Треба знайти найбільший спільний дільник (НСД) чисел 70 і 56.\n\n```python\nfrom math import gcd\n\nanswer = gcd(70, 56)\n```"}
+{"id":"8d5c7f","output":"Щоб знайти середню довжину тіні, потрібно знайти суму довжин тіні та поділити її на кількість днів.\n\n```python\nfrom fractions import Fraction\n\nlengths = [18, 16, 23, 11]\ntotal_length = sum(lengths)\nnumber_of_days = len(lengths)\naverage_length = Fraction(total_length, number_of_days)\nanswer = average_length\n```"}
+{"id":"d90e01","output":"Обчислити різницю чисел 343 і 107.\n\n```python\nanswer = 343 - 107\n```"}

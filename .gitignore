@@ -41,3 +41,5 @@ models/
 results/03_sft/*/adapter/
 results/03_sft/*/*_merged_hf/
 results/04_synthetic/*/adapter/
+
+.vscode

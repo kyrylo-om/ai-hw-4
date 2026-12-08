@@ -1,0 +1,9 @@
+,accuracy,code_error_%
+mamay+SFT/tool_short,60.0,40.0
+gemma/cot,70.0,0.0
+mamay/cot,75.0,0.0
+gemma/zero_shot,80.0,0.0
+mamay/tool,80.0,5.0
+mamay/zero_shot,85.0,0.0
+gemma/tool,95.0,0.0
+qwen3-8b/tool (teacher),95.0,0.0
