@@ -1,40 +1,48 @@
 ---
-title: Homework 1 -- Your Title Here
-author: John Doe
+title: Homework 4 -- Grade 5 Problems in Ukrainian
+author: Kyrylo Omelianchuk
 course: Artificial Intelligence · UCU
-date: 2026-10-12
+date: 2026-12-10
 ---
 
 ## Introduction
 
-Write your report here using regular **Markdown**. This text is an example — replace it.
+In this homework I was tasked with solving grade 5 math problems using a small LLM.
 
-## Method
+> No AI was used in the making of this report!!!
 
-Inline math works with single dollars: $f(x) = \sigma(Wx + b)$. Display math uses double dollars:
+## Prompting
 
-$$
-\mathcal{L}(\theta) = -\frac{1}{N}\sum_{i=1}^{N} y_i \log \hat{y}_i
-$$
+To start, the easiest way was to simply prompt the LLM. Since I had two models I could use - Gemma and Mamay (which is Gemma further trained on Ukrainian), I could simply run inference on the frozen models telling them to solve a task. Right away I needed a way to robustly evaluate the LM's answers, so any response had to end with "Відповідь: ", as was instructed in my prompts. For the prompts, you can see the full list in `src/prompts.py`, but, in short, I used three strategies: 
+- zero-shot (just the answer)
+- chain of thoughts (a step-by-step solution followed by the answer)
+- tool use (the model writes code and it's later executed during evaluation)
 
-Code blocks are highlighted:
+Naturally, I was betting the most on the code approach, since it completely avoided the biggest problem with LLMs in math being that they guess answers instead of actually computing them. Validation confirmed this:
 
-```python
-def accuracy(y_true, y_pred):
-    return (y_true == y_pred).mean()
-```
+![alt text](images/image.png)
 
-## Results
+Except Mamay initially had very high code error rates, reaching 300/382 answers being wrong. Later I found out the problem was actually on the evaluation side - it didn't use UTF-8 when parsing the output code, so any comments in Cyrillic (which Mamay was obviously making more of than Gemma) broke it.
 
-| Model    | Accuracy | F1   |
-|----------|----------|------|
-| Baseline | 0.71     | 0.68 |
-| Ours     | 0.84     | 0.82 |
+Also, after investigating the responses I got for different problems, I found out that Gemma and Mamay took the example numbers from the prompt and put them in their answers when they were unsure, which especially hurt zero-shot. Removing specific numbers helped.
 
-Images go into the `images/` folder:
+## Fine-tuning
 
-<!-- ![Training loss](images/loss.png) -->
+So up until now I was only doing infering, so it's time for some training. In this homework we're using pre-trained models with billions of parameters, so traditional training is not an option (or at least highly impractical) since:
+
+1) re-learning 4 billion parameters would take a lot of GPU memory which I do not have
+2) re-learning all weights could trigger catastrophic forgetting
+3) there's just a better way
+
+Which is LoRA. The idea is that we freeze the original model weights and train a low-rank matrix product. When multiplied, the two learned matrices still give us a matrix the same size as the original model weights, and we can add it to the original weights instead of rewriting them directly.
+
+But what do we train on? Since I use SFT, I need a train dataset with correct answers to each problem, so the student model can train on them. For this, Qwen3 is selected to be the teacher. I have ran it through each problem in the train dataset 4 times (on high temperature) with the tool use prompt and stored its answers (excluding those where the result was wrong). Qwen concluded with 1142 out of 1144 problems having at least one correct solution, which is a very good result. On validation, Qwen3 scored 0.984.
+
+But what I was surprised the most about was that the student actually outperformed the teacher. When I fine-tuned both Gemma and Mamay on Qwen's answers, Gemma scored 99.7% accuracy, and Mamay 100% on validation! That resulted in 0.99250 and 0.99344 public leaderboard scores, respectively.
 
 ## Conclusion
 
 > Summarize your findings here.
+
+gemma and mamay took the example numbers from the prompt and put them in their answers. bf16 converted to 8 bit floats during training. during the merge of the lora head with the base model, the weight changes were too small to be represented by 8 bits
+
