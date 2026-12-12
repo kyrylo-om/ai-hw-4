@@ -5,10 +5,12 @@ import re
 
 import pandas as pd
 
+from .answers import extract_code
 from .prompts import build_messages
 
 _THINK = re.compile(r"<think>.*?</think>", re.DOTALL)
 _PYTHON_BLOCK_END = re.compile(r"```(?:python|py)[ \t]*\n.*?```", re.DOTALL | re.IGNORECASE)
+_NUMBER_LITERAL = re.compile(r"""answer\s*=\s*(?:Decimal\(\s*["']-?[\d.]+["']\s*\)|-?[\d.]+)""")
 
 
 def clean_tool_solution(output: str) -> str | None:
@@ -24,14 +26,26 @@ def clean_tool_solution(output: str) -> str | None:
     return text[: blocks[-1].end()].strip()
 
 
-def select_examples(scored_samples: pd.DataFrame, per_problem: int = 2) -> pd.DataFrame:
+def hardcoded_answer(output: str) -> bool:
+    """True if the code computes nothing: its only statement assigns a number to `answer`,
+    e.g. `answer = Decimal("9400")`. Then the model did the math in its head, not in Python."""
+    code = extract_code(output) or ""
+    lines = [line.strip() for line in code.splitlines()
+             if line.strip() and not line.strip().startswith(("#", "from ", "import "))]
+    return len(lines) == 1 and bool(_NUMBER_LITERAL.fullmatch(lines[0]))
+
+
+def select_examples(scored_samples: pd.DataFrame, per_problem: int = 2, drop_hardcoded: bool = False) -> pd.DataFrame:
     """Keep correct, cleaned, de-duplicated solutions: at most `per_problem` per problem.
 
     `scored_samples`: rows of `evaluation.score(...)` for all teacher samples, with a `seed` column.
+    `drop_hardcoded`: also drop solutions whose code only writes down the answer (see `hardcoded_answer`).
     """
     ok = scored_samples[scored_samples["correct"]].copy()
     ok["solution"] = ok["output"].map(clean_tool_solution)
     ok = ok.dropna(subset=["solution"])
+    if drop_hardcoded:
+        ok = ok[~ok["solution"].map(hardcoded_answer)]
     ok["_norm"] = ok["solution"].str.replace(r"\s+", " ", regex=True)
     ok = ok.drop_duplicates(["id", "_norm"]).sort_values(["id", "seed"])
     ok = ok.groupby("id", group_keys=False).head(per_problem)
