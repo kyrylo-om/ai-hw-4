@@ -9,7 +9,13 @@ date: 2026-12-10
 
 In this homework I was tasked with solving grade 5 math problems using a small LLM.
 
-> No AI was used in the making of this report!!!
+## AI usage
+
+**Absolutely no AI was used in the making of this report!!!**
+
+If you don't believe me - I ran it through the model from my last homework and it agrees that it was written by a human!
+
+![alt text](<images/image copy.png>)
 
 ## Prompting
 
