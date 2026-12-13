@@ -40,9 +40,14 @@ But what do we train on? Since I use SFT, I need a train dataset with correct an
 
 But what I was surprised the most about was that the student actually outperformed the teacher. When I fine-tuned both Gemma and Mamay on Qwen's answers, Gemma scored 99.7% accuracy, and Mamay 100% on validation! That resulted in 0.99250 and 0.99344 public leaderboard scores, respectively.
 
-## Conclusion
+## Bonus
 
-> Summarize your findings here.
+Since during SFT I already basically distilled Qwen into Gemma/Mamay, it could count for the bonus, but I decided to be extra safe and also did a synthetic data experiment. It used a simple Python generator, so its answers are always correct. Since my validation was already 100%, it was hard to measure the effect on it, so when generating new problems I focused on the ones that the baseline models had the most trouble with. 
 
-gemma and mamay took the example numbers from the prompt and put them in their answers. bf16 converted to 8 bit floats during training. during the merge of the lora head with the base model, the weight changes were too small to be represented by 8 bits
+![alt text](images/01_per_skill_accuracy.png)
 
+The worst model results were universally on the rounding problems, and, moreover, the answers that the teacher Qwen was generating for those problems seemed to almost always hard code them like this: `answer = Decimal("466000")` without using any Python rounding tools. This was a problem, because the model resorted to guessing again instead of letting the code do the work. So to combat this, in addition to the new synthetic data, I started detecting hard-coded answers in Qwen outputs and stripping them, so the student never trained on them. This was supposed to teach it to round properly, but the effect on validation was visibly negative: 
+
+![alt text](images/output.png)
+
+So, this was an unsuccessful experiment.
